@@ -4,7 +4,7 @@ const Art = (() => {
     bun: '#e39a43', bunShade: '#c57a2a', seed: '#fff4dc', lettuce: '#5aa83c', tomato: '#e0452f',
     cheese: '#ffc93a', patty: '#5b3422', pattyLine: '#3f2216', bacon: '#b8432c', chicken: '#e0a24c',
     chickenDot: '#c4832f', onion: '#f5e7c8', sauce: '#f07a2a', veggie: '#7a8f3a',
-    brand: '#e8590c', brandDark: '#a9400b', gold: '#ffc94d', cream: '#fff8ef', ink: '#2a1d16',
+    brand: '#d62828', brandDark: '#9d1720', gold: '#ffc94d', cream: '#fff8ef', ink: '#2a1d16',
   };
 
   // Hambúrguer montado em camadas (de cima para baixo)

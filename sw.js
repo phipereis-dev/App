@@ -1,5 +1,5 @@
 // Service worker: guarda os arquivos do app para funcionar offline
-const CACHE = 'brasa-burger-v2';
+const CACHE = 'steakberry-v1';
 const FILES = ['./', 'index.html', 'css/styles.css', 'js/art.js', 'js/data.js', 'js/app.js', 'icon.svg', 'manifest.json'];
 
 self.addEventListener('install', (e) => {

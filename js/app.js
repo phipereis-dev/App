@@ -1,4 +1,4 @@
-// Brasa Burger — app de pedidos com painel de administrador (HTML/CSS/JS puro)
+// Steakberry — app de pedidos com painel de administrador (HTML/CSS/JS puro)
 (() => {
   'use strict';
 
