@@ -1,4 +1,4 @@
-/* Brasa Burger — carvão, chama e dourado. Layout: app de celular em coluna única (máx. 560px) com faixas escuras no topo e barra de abas fixa. */
+/* Steakberry — carvão, chama e dourado. Layout: app de celular em coluna única (máx. 560px) com faixas escuras no topo e barra de abas fixa. */
 :root {
   --bg: #f4efe9;
   --surface: #ffffff;
@@ -6,10 +6,10 @@
   --ink: #24170f;
   --muted: #7d6b5e;
   --line: #e8ddd1;
-  --band: #2a1a12;
+  --band: #1a1214;
   --band-ink: #fff6ec;
-  --flame: #e8590c;
-  --flame-2: #c2410c;
+  --flame: #d62828;
+  --flame-2: #9d1720;
   --gold: #ffc94d;
   --ok: #2f855a;
   --danger: #c53030;
@@ -109,7 +109,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .btn-primary:hover { background: var(--flame-2); }
 .btn-outline { border-color: var(--flame); color: var(--flame); background: transparent; }
 .btn-light { background: #fff; color: #b84a08; border-color: var(--gold); }
-.btn-gold { background: var(--gold); color: #2a1a12; }
+.btn-gold { background: var(--gold); color: #1a1214; }
 .btn-link { background: none; color: var(--flame); min-height: 40px; }
 .btn-ghost-danger { background: none; color: var(--danger); border-color: var(--line); }
 .btn-sm { min-height: 38px; padding: 0 16px; font-size: .92rem; }
@@ -131,11 +131,11 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .banner-art { height: 150px; }
 .tone-night { background: radial-gradient(circle at 80% 40%, #4a2a18, #120b07 70%); color: #fff6ec; }
 .tone-night h2 { color: var(--gold); }
-.tone-flame { background: linear-gradient(135deg, #ff8a3d, #c2410c); color: #fff; }
-.tone-flame .btn-primary { background: #2a1a12; }
-.tone-cream { background: linear-gradient(135deg, #fff3e2, #f6d6b3); color: #2a1a12; }
-.tone-gold { background: linear-gradient(135deg, #ffd977, #ffb627); color: #2a1a12; }
-.tone-gold .btn-primary, .tone-cream .btn-primary { background: #2a1a12; }
+.tone-flame { background: linear-gradient(135deg, #ef4b4b, #9d1720); color: #fff; }
+.tone-flame .btn-primary { background: #1a1214; }
+.tone-cream { background: linear-gradient(135deg, #fff3e2, #f6d6b3); color: #1a1214; }
+.tone-gold { background: linear-gradient(135deg, #ffd977, #ffb627); color: #1a1214; }
+.tone-gold .btn-primary, .tone-cream .btn-primary { background: #1a1214; }
 .dots { display: flex; justify-content: center; gap: 8px; }
 .dots button { width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; background: var(--line); transition: width .2s, background .2s; }
 .dots button.on { width: 28px; background: var(--muted); }
@@ -173,9 +173,9 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .earn-badge { width: 66px; height: 66px; border-radius: 50%; border: 3px solid var(--gold); display: grid; place-content: center; text-align: center; font-size: .58rem; font-weight: 700; text-transform: uppercase; line-height: 1.05; color: var(--gold); }
 .earn-badge b { font-family: var(--display); font-size: 1.4rem; }
 .wide-art { height: 130px; align-self: center; }
-.wide-price { display: grid; grid-template-columns: auto auto auto; align-items: start; color: #2a1a12; font-family: var(--display); line-height: .85; justify-items: start; }
+.wide-price { display: grid; grid-template-columns: auto auto auto; align-items: start; color: #1a1214; font-family: var(--display); line-height: .85; justify-items: start; }
 .wide-price small { font-weight: 800; padding-top: 4px; }
-.wide-price b { font-size: 2.8rem; font-weight: 800; color: #2a1a12; }
+.wide-price b { font-size: 2.8rem; font-weight: 800; color: #1a1214; }
 .wide-price sup { font-weight: 800; padding-top: 4px; }
 .wide-price span { grid-column: 1 / -1; font-size: .72rem; font-weight: 800; text-transform: uppercase; max-width: 110px; margin-top: 6px; line-height: 1.1; }
 
@@ -205,7 +205,7 @@ section > .card + .hscroll { margin-top: 14px; }
 .earn { display: inline-flex; align-items: center; gap: 4px; background: var(--soft); border-radius: 12px 12px 0 0; padding: 4px 12px; font-size: .78rem; font-weight: 600; margin-top: 4px; }
 .earn .ic { width: 14px; height: 14px; color: var(--flame); fill: var(--gold); }
 .offer-card > .offer-price:last-child { margin-bottom: 14px; }
-.flag { position: absolute; top: 0; left: 50%; transform: translateX(-50%); background: var(--gold); color: #2a1a12; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 3px 12px; border-radius: 0 0 10px 10px; white-space: nowrap; }
+.flag { position: absolute; top: 0; left: 50%; transform: translateX(-50%); background: var(--gold); color: #1a1214; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 3px 12px; border-radius: 0 0 10px 10px; white-space: nowrap; }
 .offer-card.dark { background: var(--band); color: #fff6ec; }
 .offer-card.dark .offer-price { border-color: rgba(255, 255, 255, .15); color: var(--gold); }
 .offer-card.dark .earn { background: rgba(255, 201, 77, .15); }
@@ -392,12 +392,12 @@ input.invalid { border-color: var(--danger); }
 .promo-close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; background: none; color: var(--flame); display: grid; place-items: center; }
 .promo-close .ic { width: 28px; height: 28px; }
 .promo-title { font-family: var(--display); font-weight: 800; font-size: 2.4rem; line-height: 1; text-transform: uppercase; letter-spacing: -.01em; }
-.promo-pill { background: var(--gold); color: #2a1a12; font-family: var(--display); font-weight: 800; text-transform: uppercase; padding: 4px 18px; border-radius: 999px; }
+.promo-pill { background: var(--gold); color: #1a1214; font-family: var(--display); font-weight: 800; text-transform: uppercase; padding: 4px 18px; border-radius: 999px; }
 .promo-main { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 8px; width: 100%; }
 .promo-art { height: 190px; }
 .promo-side { display: grid; justify-items: start; gap: 10px; text-align: left; }
 .promo-side p { font-family: var(--display); font-weight: 800; font-size: 1.15rem; text-transform: uppercase; line-height: 1.1; }
-.promo-off { width: 88px; height: 88px; border-radius: 50%; background: var(--gold); color: #2a1a12; display: grid; place-content: center; text-align: center; font-family: var(--display); line-height: .9; transform: rotate(-8deg); }
+.promo-off { width: 88px; height: 88px; border-radius: 50%; background: var(--gold); color: #1a1214; display: grid; place-content: center; text-align: center; font-family: var(--display); line-height: .9; transform: rotate(-8deg); }
 .promo-off b { font-size: 2rem; font-weight: 800; }
 .promo-off small { font-weight: 800; }
 .promo-save { font-family: var(--display); font-weight: 800; font-size: 1.5rem; color: var(--gold); text-transform: uppercase; }
