@@ -57,7 +57,17 @@ Style: Onoma,{fonte},{int(tam*1.8)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     linhas = []
-    for l in edl.get("legendas", []):
+    legs = edl.get("legendas", [])
+    if edl.get("bolinha"):
+        # estilo pré-escolar: texto amarelo inteiro + bolinha pulando de sílaba em sílaba
+        import sys
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import bolinha
+        arq = edl.get("fonte_arquivo", "/usr/share/fonts/truetype/fredoka/Fredoka.ttf")
+        com = [l for l in legs if l.get("palavras")]
+        linhas += bolinha.eventos(com, W, H, tam, arq, ass_time, contorno=max(3, int(H * 0.006)))
+        legs = [l for l in legs if not l.get("palavras")]
+    for l in legs:
         # entra com um "pop" curto (escala 85%→100% em 120 ms)
         pop = r"{\fscx85\fscy85\t(0,120,\fscx100\fscy100)}"
         if l.get("palavras"):

@@ -150,8 +150,8 @@ def main():
              "transicao": "dissolve", "dur_transicao": TRANS}
         planos.append(p)
         assert k == 0 or PLANOS[k - 1][2] != cena, f"cena repetida em sequência: {cena}"
-    edl = {"musica": "../../midia/Amigos_do_Polo.m4a", "saida": "../../renders/amigos_do_polo_v7.mp4",
-           "largura": 1280, "altura": 720, "fps": 24, "fonte": "Fredoka", "fade_final": 1.0,
+    edl = {"musica": "../../midia/Amigos_do_Polo.m4a", "saida": "../../renders/amigos_do_polo_v8.mp4",
+           "largura": 1280, "altura": 720, "fps": 24, "fonte": "Fredoka", "fade_final": 1.0, "bolinha": True,
            "planos": planos, "legendas": legendas,
            "onomatopeias": [
                {"inicio": 14.5, "fim": 17.6, "texto": "BRR!", "x": 0.78, "y": 0.28},

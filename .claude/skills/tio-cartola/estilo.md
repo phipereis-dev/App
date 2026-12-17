@@ -44,9 +44,11 @@ Duas fontes, nesta ordem de prioridade:
 - **Personagem Tio Cartola:** homem alto e magro, cabelo cacheado castanho-escuro volumoso, **cartola azul-petróleo com remendos** (rosa, amarelo, roxo), faixa dourada com estrelinhas e pena colorida (é o logo do canal), fraque roxo com remendos, colete mostarda, gravata-borboleta azul-petróleo de bolinhas, cachecol listrado vermelho e branco, calça oliva, meias listradas, botas marrons e **violãozinho de madeira**. É bem diferente do Bita: sem terno preto e sem bigode ruivo.
 - Os bichos têm olhos ovais brilhantes e bochechas rosadas, com uma ficha "character sheet" para cada um.
 
-## Legenda (quando for feita)
-- Palavra por palavra, **amarela e branca com contorno preto**, centralizada embaixo, uma linha por vez.
-- Pode ser feita pela letra automática do CapCut ou pela `montar.py` (legenda ASS), quando houver os tempos exatos dos versos.
+## Legenda (aprovada: estilo com bolinha)
+- Texto **amarelo em caixa alta**, fonte Fredoka Bold, **contorno preto**, centralizado embaixo, uma linha por vez.
+- **Bolinha amarela** que espera no começo da linha, **pula em arco de sílaba em sílaba** no instante em que cada uma é cantada, **achata ao cair** e **fica parada nas pausas** da música.
+- É feita pela `montar.py` com `"bolinha": true` no edl. Os tempos de cada palavra vêm do Whisper (`versos.json` + `transcricao.json`). A divisão das sílabas fica em `ferramentas/bolinha.py`.
+- Sem bolinha (`"bolinha": false`), a legenda fica branca e vira amarela palavra por palavra.
 
 ## Edição (resumo, detalhes em `etapa-4-edicao.md`)
 - Troca de cena **na batida e no início do verso**. Transições suaves (fade de 0,3 s).

@@ -285,6 +285,6 @@ Wide background illustration, no characters. A cheerful Antarctic landscape: smo
 1. Decidir o nome do canal (Tio Cartola ou Tremendão) e ajustar a vinheta.
 2. Gerar a Cena B da abertura e montar a abertura com o letreiro.
 3. ~~Pegar o tempo exato de cada verso de "Amigos do Polo"~~ Feito: `musicas/01-amigos-do-polo/versos.json` (Whisper). A edição v5 reposicionou os bichos (aguardando aprovação).
-4. Colocar a letra na tela.
+4. ~~Colocar a letra na tela.~~ Feito: legenda com bolinha pulando por sílaba (`ferramentas/bolinha.py`, `"bolinha": true`).
 5. Melhorar a resolução (o Flow entrega em 640×360). Ver se o Flow tem upscale ou download em 1080p.
 6. Criar a próxima música no mesmo estilo e voz (próximos destinos de viagem: fundo do mar, fazenda, floresta, dinossauros…).

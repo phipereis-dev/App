@@ -1,11 +1,12 @@
 {
  "musica": "../../midia/Amigos_do_Polo.m4a",
- "saida": "../../renders/amigos_do_polo_v7.mp4",
+ "saida": "../../renders/amigos_do_polo_v8.mp4",
  "largura": 1280,
  "altura": 720,
  "fps": 24,
  "fonte": "Fredoka",
  "fade_final": 1.0,
+ "bolinha": true,
  "planos": [
   {
    "clip": "../../midia/cenas/abertura_A_cartola.mp4",
