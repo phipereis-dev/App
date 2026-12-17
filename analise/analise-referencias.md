@@ -190,6 +190,6 @@ Base para o estilo do **Tio Cartola**. A ideia é usar estes vídeos como **insp
 
 ## 9. Quadros de referência
 
-As folhas de quadros estão em `analise/quadros/`:
+As folhas de quadros ficaram fora do repositório (ele é público e as imagens são dos vídeos originais). Para refazê-las, use o FFmpeg com `fps=1/3,tile=6x8` (visão geral) ou `fps=2,tile=8x5` (detalhe):
 - `*_visao-geral.jpg`: um quadro a cada 3 s, do vídeo inteiro.
 - `elefante_0-20s.jpg`, `fazendinha_20-40s.jpg`, `safari_20-40s.jpg`, `safari_95-115s.jpg`: um quadro a cada 0,5 s, para ver as transições de perto.
