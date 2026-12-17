@@ -235,7 +235,7 @@ O script `montagem/monta.py` reproduz essa versão. Ajuste os caminhos antes de 
 ## Abertura do canal (vinheta)
 
 - **Cena A** (pronta): a cartola cai, quica e solta os bichinhos.
-- **Cena B** (falta gerar): o Tio Cartola pula na tela, toca uma vez no violão e pisca, deixando espaço embaixo pro título. Prompt:
+- **Cena B** (substituída): a abertura nova segue o padrão rápido das referências, com 4 s, arte-chave e animação (ver `canal/identidade-visual.md`, seção 4).
 
 ```
 On a bright colorful background with soft rainbow swirls, music notes and golden stars spinning around, Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal patchwork magic top hat firmly on his head the whole time (he never takes it off), red and white striped scarf, jumps into the center of the screen in a burst of golden sparkles holding his small wooden guitar, lands with a bouncy pose, strums the guitar once and winks at the camera. His curly hair and scarf bounce with the movement. Empty space at the bottom of the screen for the title. Fast, energetic, fluid animation, constant motion, not static. His mouth stays closed with a gentle happy smile, he is not singing and not talking. No dialogue, no speech. Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines, fun kids TV show intro

@@ -49,3 +49,36 @@ Troque só o que está entre colchetes:
 ```
 YouTube thumbnail for a kids music video, 16:9. Big and close: Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal patchwork magic top hat firmly on his head the whole time (he never takes it off), red and white striped scarf, purple tailcoat, on the right side of the image from the waist up, [o que ele faz], with a closed happy smile. Next to him [1 a 3 bichos da música], all looking at the camera. Background: bright [cor do tema] sunburst rays, golden sparkles, [1 elemento do cenário] at the bottom. Empty plain space on the left third for a title. High contrast, very colorful, eye-catching. His mouth stays closed with a gentle happy smile. No text, no letters. Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines
 ```
+
+## 4. Abertura rápida (estilo das referências)
+
+O que as referências fazem:
+- **Bita (~4,5 s):**
+  - fundo amarelo-laranja com bolinhas de luz (bokeh);
+  - o logo surge pequeno no centro e cresce;
+  - o Bita aparece levantando a cartola e os bichos explodem em leque atrás dele;
+  - a arte fica parada uns 2 s;
+  - sai por um círculo (íris) que abre na primeira cena da música.
+- **Galinha (~2 s):**
+  - o logo voa de perto com zoom;
+  - a galinha acena;
+  - o logo some em zoom e entra a música.
+- **Regra:** é curta (2 a 5 s) e tem uma ação só: aparecer, acenar e mostrar o logo. Não conta história.
+
+Plano do Tio Cartola (4 s), feito em 2 peças:
+
+**Peça 1: arte-chave (imagem 16:9).** Serve também de banner e de fundo da capa.
+```
+Kids channel key art, 16:9, centered group composition. Warm glowing yellow and orange background with soft round bokeh light circles. In the center, Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal patchwork magic top hat firmly on his head the whole time (he never takes it off), red and white striped scarf, purple patchwork tailcoat, mustard vest, holding his small wooden guitar up with one hand and winking with a closed happy smile. Bursting out behind him in a fan shape, cute friendly animals peeking out: a penguin, a chubby seal, a little whale, a duck, a turtle, a lion cub, a monkey, a butterfly and a little bird, all with shiny oval eyes and rosy cheeks, all smiling at the camera. Golden sparkles and colorful music notes. Empty space at the bottom center for the channel logo. His mouth stays closed with a gentle happy smile. No text, no letters, no trees. Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines
+```
+
+**Peça 2: animação.** No Flow, use "Frames to video" com a arte-chave como **último quadro** (end frame).
+```
+Fast fun kids TV show intro, 4 seconds. Starts on an empty warm yellow and orange background with soft bokeh lights. A burst of golden sparkles pops in the center and Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal patchwork magic top hat firmly on his head the whole time (he never takes it off), red and white striped scarf, springs up into view holding his small wooden guitar, then all the animals pop out from behind him one after another in a fan, bouncing into place, and everyone settles into the final pose winking at the camera. Snappy bouncy cartoon motion, fluid animation, not static. His mouth stays closed with a gentle happy smile, he is not singing and not talking. No dialogue, no speech, no singing. Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines
+```
+
+**Montagem (o Claude faz):**
+- o logo "Tio Cartola" (Fredoka, num selo arredondado) entra com pulo e quica embaixo;
+- a imagem segura ~1,5 s;
+- sai por um círculo (íris) para a primeira cena da música;
+- a trilha é a vinheta curta.
