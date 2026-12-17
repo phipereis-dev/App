@@ -1,6 +1,6 @@
 # Etapa 4: Edição sincronizada e fluida
 
-Entrada: os clipes `cena_NN.mp4`, a música, o `versos.json` e o `cenas.md`. Saída: `renders/<nome>_v01.mp4` em 16:9 e o corte vertical do refrão.
+Entrada: os clipes `cena_NN.mp4`, a música, o `versos.json` e o `cenas.md`. Saída: `renders/<nome>_v01.mp4` em 16:9 1280×720 (Main 3.1, yuv420p, AAC 44,1 kHz estéreo, faststart: toca no Android) e o corte vertical do refrão.
 
 Meta: **o vídeo conta exatamente o que a música canta, verso por verso**, e a troca de imagem nunca parece um corte de clipe. Ela parece a câmera ou o desenho seguindo a música.
 
@@ -34,6 +34,8 @@ Uma entrada por verso, com `inicio` e `fim` iguais aos do verso: o `fim` de um v
 
 - **Câmera sempre viva:** todo plano parado ganha um `zoom` sutil (1,00→1,04) ou um `deslize` de 20–60 px. Alterne a direção entre planos vizinhos, sem repetir o mesmo movimento duas vezes seguidas.
 - **Continuidade de direção:** se o plano termina indo para a direita, o próximo começa indo para a direita (use `deslize`).
+- **Nunca repita pedaços da mesma cena em sequência**: o usuário chama isso de "glitch" e detesta.
+- **Cenas passam inteiras**, mais lentas se preciso para preencher o trecho: até ~10% (`velocidade` 0,9), e até 25% (0,8) nas de 7 s. Não acelere além de 1,1.
 - **Não repita o mesmo clipe** em versos seguidos. Num refrão que volta, troque o enquadramento: o 1º geral, o 2º mais fechado, o 3º com a banda inteira.
 - Varie o ritmo como as referências: estrofes com 1 plano por verso, ponte com um plano longo e refrão final com mais trocas (2 por verso, se houver material).
 

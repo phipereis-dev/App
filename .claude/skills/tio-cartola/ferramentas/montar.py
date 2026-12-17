@@ -8,7 +8,7 @@ Formato do edl.json:
 {
   "musica": "musica.mp3",
   "saida": "renders/clipe_v01.mp4",
-  "largura": 1920, "altura": 1080, "fps": 30,
+  "largura": 1280, "altura": 720, "fps": 30,  # padrão do canal (Flow 640x360 ampliado com lanczos)
   "fonte": "Fredoka",                  # nome da fonte (instalada) para a legenda
   "planos": [
     {"clip": "clipes/cena_01.mp4",     # arquivo
@@ -77,7 +77,7 @@ def main():
     a = ap.parse_args()
     base = os.path.dirname(os.path.abspath(a.edl))
     edl = json.load(open(a.edl, encoding="utf-8"))
-    W, H, FPS = edl.get("largura", 1920), edl.get("altura", 1080), edl.get("fps", 30)
+    W, H, FPS = edl.get("largura", 1280), edl.get("altura", 720), edl.get("fps", 30)
     if a.rascunho:
         W, H = 640, 360
     P = edl["planos"]
@@ -106,8 +106,8 @@ def main():
         cx = f"(iw-{W})/2+({dx0}+({dx1}-{dx0})*t/{dur:.4f})*{s}"
         cy = f"(ih-{H})/2+({dy0}+({dy1}-{dy0})*t/{dur:.4f})*{s}"
         vf = (f"trim=start={entrada:.4f},setpts=(PTS-STARTPTS)/{vel},fps={FPS},"
-              f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-              f"scale=w='trunc({W}*{zexpr}/2)*2':h='trunc({H}*{zexpr}/2)*2':eval=frame,"
+              f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
+              f"scale=w='trunc({W}*{zexpr}/2)*2':h='trunc({H}*{zexpr}/2)*2':eval=frame:flags=lanczos,"
               f"crop={W}:{H}:x='max(0,min(iw-{W},{cx}))':y='max(0,min(ih-{H},{cy}))',"
               f"tpad=stop_mode=clone:stop_duration={dur:.4f},trim=duration={dur:.4f},setsar=1,format=yuv420p")
         out = os.path.join(tmp, f"seg_{i:03d}.mp4")
@@ -127,7 +127,7 @@ def main():
         tipo = XFADE.get(t, "fade")
         off = acum - td[i - 1]
         lab = f"[v{i}]"
-        filtros.append(f"{ult}[{i}:v]xfade=transition={tipo}:duration={td[i-1]:.4f}:offset={off:.4f}{lab}")
+        filtros.append(f"{ult}[{i}:v]xfade=transition={tipo}:duration={td[i-1]:.4f}:offset={off:.4f},format=yuv420p{lab}")
         ult = lab
         acum = acum + segs[i][1] - td[i - 1]
 
@@ -145,7 +145,10 @@ def main():
     cmd = ["ffmpeg", "-v", "error", "-y"] + entradas + ["-i", rel(edl["musica"]),
            "-filter_complex", ";".join(filtros), "-map", "[vout]", "-map", f"{len(segs)}:a",
            "-c:v", "libx264", "-preset", "veryfast" if a.rascunho else "slow", "-crf", "18",
-           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", saida]
+           # compatível com o celular Android do usuário (xfade sozinho gera yuv444p, que não toca)
+           "-profile:v", "main", "-level", "3.1" if W * H <= 1280 * 720 else "4.0",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+           "-movflags", "+faststart", "-shortest", saida]
     subprocess.run(cmd, check=True)
     print("Renderizado:", saida, f"(vídeo termina em {ini0 + acum:.2f}s)")
 

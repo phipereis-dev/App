@@ -45,28 +45,43 @@ Avoid: text, logos, extra characters, design changes, distorted faces, sudden ca
 Nomeie os arquivos que a pessoa vai gerar como `cena_NN.mp4`. A edição depende desse nome.
 
 ## Gerador usado: Google Flow (Veo)
-A pessoa gera os clipes no **Flow** (labs.google/flow). Adapte os prompts assim:
+Os clipes são gerados no **Flow**. O **"Ingredients"** aceita no máximo **3 imagens de referência** por cena.
 
-- **Duração fixa de 8 s por clipe.** A 88 BPM, um verso dura 2,73 s e dois versos 5,45 s. Então **1 clipe = 2 versos do mesmo assunto + alças** (cabe nos 8 s). A edição usa só o trecho certo. Exceção: um clipe só para um verso de acento (revelação, susto).
-- **Personagem igual em todos os clipes:** use **"Ingredientes para vídeo"** com as imagens das fichas aprovadas (personagem e cenário) como ingredientes. Não descreva o personagem de um jeito diferente do que está na ficha.
-- **Emenda perfeita:** use **"Frames para vídeo"**. O **quadro final** de um clipe vira o **quadro inicial** do próximo (exporte o último quadro com FFmpeg e envie). É a melhor forma de a edição não parecer cortada.
-- **Estender:** a ponte (plano longo de suspense) pode ser feita com **Estender** a partir do clipe anterior.
-- **Áudio do Veo:** o Flow gera som junto. Peça sempre **"no music, no dialogue, no singing"**. Só efeitos de ambiente, se for o caso. Na edição o áudio do clipe é descartado e fica só a música.
-- **Sem texto:** termine o prompt com "no text, no subtitles, no logos". O Veo às vezes escreve na tela.
-- **Proporção:** 16:9 (paisagem). Para o corte vertical, a edição recorta o centro, então **mantenha o personagem no terço central** (escreva "character centered" no prompt).
-- **Prompt em inglês**, no formato do modelo acima. Inclua o estilo completo em todo prompt, porque o Flow não "lembra" o estilo entre gerações.
-- **Nome dos arquivos ao baixar:** `cena_NN.mp4` (NN = número da cena na tabela).
+**Regras aprendidas na prática (obrigatórias):**
+1. **A cartola nunca sai da cabeça.** Senão o Flow duplica o chapéu ou deixa o Tio careca. Coisas mágicas aparecem **num estalo de dedos** ou em **faíscas que saem do topo da cartola** (com ela na cabeça), nunca tirando a cartola.
+2. **Sempre descrever o cabelo cacheado.** Sem isso, ele sai careca.
+3. **Boca sempre fechada.** Ele nunca canta nem fala.
+4. Cenas sem ele: **"No humans, animals only"**.
+5. Cenário sem árvores (neve, mar, céu): escrever **"no trees"**.
+6. Contra o efeito de "PNG parado": **"Smooth, lively, fluid full-body animation, constant motion, not static"**.
+7. Objetos em tamanho normal: escrever **"normal-sized"**.
 
-Modelo para o Flow:
+**Começo de todo prompt com ele:**
 ```
-[Ingredients: <ficha personagem>, <ficha cenário>]
-Children's 2D cartoon music video shot, 8 seconds, 16:9, character centered.
-0–1s: <início, igual ao fim do clipe anterior>.
-1–4s: <ação do verso 1, ação principal em ~X s, dancing to an 88 BPM beat>.
-4–7s: <ação do verso 2>.
-7–8s: <final que prepara a próxima cena / transição desenhada>.
-Camera: <movimento suave>.
-Style: thick dark outlines, bold saturated flat colors, soft cel shading, big expressive eyes, squash and stretch, smooth animation, same design as the ingredient images.
-Audio: no music, no dialogue, no singing.
-No text, no subtitles, no logos.
+Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal patchwork magic top hat firmly on his head the whole time (he never takes it off), red and white striped scarf,
+```
+**Fim de todo prompt com ele:**
+```
+His mouth stays closed with a gentle happy smile the whole time, he is not singing and not talking. No dialogue, no speech, no singing.
+```
+**Sufixo de estilo (todo prompt):**
+```
+Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines, preschool music video style
+```
+
+**Duração e encaixe:** o Flow gera clipes de ~8 s. A 112 BPM, 1 verso ≈ 4,3 s e 2 versos ≈ 8,5 s (4 compassos = 8,544 s). Então **1 clipe = 2 versos do mesmo bicho**: a cena passa inteira, ~7% mais lenta, e preenche os 4 compassos. Quando os 2 versos falam de bichos diferentes ("Quem…? É o pinguim / Quem…? É a foca"), faça **1 clipe por bicho** (4,3 s cada) e use só o melhor trecho, sem repetir pedaço.
+
+**Emenda sem cara de corte:** use **"Frames to video"**. O último quadro de um clipe vira o primeiro do próximo (extraio com FFmpeg).
+
+**Áudio do Veo:** o som do clipe é descartado na montagem. Mesmo assim, peça "no music".
+
+**Nome dos arquivos ao baixar:** `cena_NN.mp4`, com NN = número na tabela de `cenas.md`.
+
+**Modelo de prompt para o Flow:**
+```
+[Ingredients (máx. 3): ficha do Tio Cartola, ficha do bicho, cenário]
+<Começo padrão do Tio Cartola, se ele aparece> <ação do verso, com o bicho que a letra cita fazendo o que a letra diz>, <ação secundária: dançando no ritmo>, <câmera: movimento suave>, ending with <pose final que prepara a próxima cena>.
+Smooth, lively, fluid full-body animation, constant motion, not static. <"No humans, animals only" se ele não aparece> <"no trees" se for o caso> No text, no subtitles, no music.
+<Fim padrão do Tio Cartola, se ele aparece>
+Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines, preschool music video style
 ```

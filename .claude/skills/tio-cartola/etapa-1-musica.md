@@ -2,7 +2,7 @@
 
 ## Passo a passo
 1. **Tema.** Se a pessoa não deu um, sugira 3 ideias em uma linha cada. Cada uma precisa de um **mecanismo** (o que conduz o clipe: a cartola, uma viagem, um dia na fazenda) e de uma **virada** (a surpresa da ponte).
-2. **Estrutura.** Use a estrutura padrão de `estilo.md`. Calcule o mapa de compassos a 88 BPM (1 verso = 1 compasso = 2,73 s). Uma estrofe de 4 versos dura 10,9 s.
+2. **Estrutura.** Use a estrutura padrão de `estilo.md`. Padrão do canal: 112 BPM (1 verso ≈ 2 compassos ≈ 4,3 s; 4 versos ≈ 17,1 s). Marque `[Intro]`, `[Refrão]`, `[Verso N]`, `[Ponte]`, `[Refrão final 2x]`, `[Outro]`.
 3. **Letra.** Siga as regras de letra de `estilo.md`. Depois confira:
    - [ ] cada estrofe tem um tema e uma graça no 4º verso;
    - [ ] o refrão tem 4 versos, um gesto (palmas, pulo) e o nome do canal;
@@ -13,7 +13,7 @@
    - [ ] o refrão B e o refrão C são o mesmo verso com o enfeite trocado;
    - [ ] **cada verso pode ser desenhado.** Se não dá para mostrar na tela, reescreva;
    - [ ] nenhuma frase ou melodia copiada das referências.
-4. **Prompt de música.** Escreva o estilo para o gerador (Suno, Udio…) com BPM, tom, instrumentos, vozes (tio + coro infantil), a pausa da revelação e a ponte mais vazia.
+4. **Prompt de música.** Use o **prompt de estilo aprovado do canal, sem mudar nada** (está em `estilo.md`). O usuário gera no Flow Music, 2 ou 3 versões, e escolhe uma.
 5. **Mapa de cenas (rascunho).** Uma linha por verso dizendo o que aparece. Vira a base da etapa 2.
 6. Salve em `musicas/<NN-nome>/letra.md`, crie o `estado.md` e faça commit.
 
