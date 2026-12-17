@@ -56,7 +56,7 @@ Para crianças de 1 a 6 anos assistirem com a família.
 ### Playlists para criar
 
 - **Músicas do Tio Cartola** (todas)
-- **Viagens do Tio Cartola: Polo Sul**, e uma para cada destino
+- **Especial de Inverno ❄️** (Polo Sul e músicas de frio). Depois, uma para cada tema
 - **Músicas de bichinhos**
 
 Playlists longas mantêm a criança assistindo, e isso é o que mais faz o canal crescer.
