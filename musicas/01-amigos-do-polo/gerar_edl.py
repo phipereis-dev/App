@@ -61,7 +61,8 @@ _dur = {"N1_paisagem": 8.04, "brr": 8.04, "a01_treno_pinguins": 8.04, "a02_balei
         "gorro_v2": 8.04, "a04_patinacao": 8.04, "a05_treno_foca": 8.04, "a06_balao": 8.04, "a07_barco": 8.04,
         "a08_boneco_neve": 8.04, "a09_surfe": 7.04, "a10_trenzinho": 7.04, "a11_bolinha_neve": 7.04,
         "a12_aurora": 7.04, "N2_pinguins": 7.04, "N1b_paisagem": 7.04, "N3_flocos": 8.04, "N4_baleia": 8.04,
-        "N5_danca": 8.04, "encerramento": 8.04, "abertura_A_cartola": 8.04}
+        "N5_danca": 8.04, "encerramento": 8.04, "abertura_A_cartola": 8.04,
+        "cena05_pinguim": 9.02, "cena06_foca": 9.02, "foca_deitada": 8.04, "pulo_gelo": 8.04}
 for _n, _d in _dur.items():
     if os.path.exists(os.path.join(AQUI, _CEN, _n + ".mp4")):
         FONTES[_n] = (_CEN + _n + ".mp4", 0.05, _d - 0.08)
@@ -74,11 +75,11 @@ PLANOS = [
     (12.90, 17.92, "brr", "A"),               # "brr, brr, que friozinho bom"
     (17.92, 22.32, "N5_danca", "A"),          # "cada um tem seu jeito": pinguim, foca e baleia dançando
     (22.32, 27.50, "N2_pinguins", "A"),       # "quem anda de terno sem ir trabalhar?": fila de pinguins
-    (27.50, 36.08, "cena05_pinguim", "F"),    # "é o pinguim, que adora escorregar": escorrega no "escorregar" (v4)
+    (27.50, 36.08, "cena05_pinguim", "F"),    # "é o pinguim, que adora escorregar": anda e escorrega de barriga
     (36.08, 39.66, "a04_patinacao", "A"),     # repete o pinguim: patinação com os pinguins
-    (39.66, 48.16, "cena06_foca", "F"),       # "quem tem bigode e dorme no chão gelado": foca dormindo (v4)
+    (39.66, 48.16, "cena06_foca", "F"),       # "quem tem bigode e dorme no chão gelado": foca dormindo
     (48.16, 53.60, "a05_treno_foca", "A"),    # "é a foca gordinha"
-    (53.60, 58.02, "a11_bolinha_neve", "A"),  # "deitada de lado" (provisório: trocar pela cena nova da foca deitada)
+    (53.60, 58.02, "foca_deitada", "A"),      # "deitada de lado"
     (58.02, 62.16, "a10_trenzinho", "A"),     # refrão 2
     (62.16, 66.72, "a01_treno_pinguins", "A"),# "cada bicho é um amigo"
     (66.72, 70.30, "brr", "B"),               # "brr"
@@ -90,7 +91,7 @@ PLANOS = [
     (100.80, 106.50, "a06_balao", "A"),       # "fiu, fiu, vento a soprar": balão no vento
     (106.50, 109.82, "N3_flocos", "A"),       # vento com flocos e notas
     (109.82, 114.26, "a09_surfe", "A"),       # "fiu, fiu" (repete)
-    (114.26, 118.40, "a04_patinacao", "B"),   # "plof, plof, no gelo vou pular" (provisório: trocar pela cena nova)
+    (114.26, 118.40, "pulo_gelo", "A"),       # "plof, plof, no gelo vou pular": pulando de bloco em bloco
     (118.40, 121.30, "N3_flocos", "B"),       # "brr, brr": neve rodando
     (121.30, 127.56, "a08_boneco_neve", "B"), # "hora de voltar": gorro no boneco de neve
     (127.56, 131.86, "a10_trenzinho", "B"),   # refrão 3
@@ -149,7 +150,7 @@ def main():
              "transicao": "dissolve", "dur_transicao": TRANS}
         planos.append(p)
         assert k == 0 or PLANOS[k - 1][2] != cena, f"cena repetida em sequência: {cena}"
-    edl = {"musica": "../../midia/Amigos_do_Polo.m4a", "saida": "../../renders/amigos_do_polo_v6.mp4",
+    edl = {"musica": "../../midia/Amigos_do_Polo.m4a", "saida": "../../renders/amigos_do_polo_v7.mp4",
            "largura": 1280, "altura": 720, "fps": 24, "fonte": "Fredoka", "fade_final": 1.0,
            "planos": planos, "legendas": legendas,
            "onomatopeias": [

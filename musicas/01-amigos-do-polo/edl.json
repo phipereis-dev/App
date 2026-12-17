@@ -1,6 +1,6 @@
 {
  "musica": "../../midia/Amigos_do_Polo.m4a",
- "saida": "../../renders/amigos_do_polo_v6.mp4",
+ "saida": "../../renders/amigos_do_polo_v7.mp4",
  "largura": 1280,
  "altura": 720,
  "fps": 24,
@@ -78,12 +78,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/cena05_pinguim.mp4",
    "cena": "cena05_pinguim",
    "inicio": 27.5,
    "fim": 36.08,
-   "entrada": 22.385,
-   "velocidade": 0.901,
+   "entrada": 0.2,
+   "velocidade": 1.0,
    "zoom": [
     1.04,
     1.0
@@ -106,12 +106,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/cena06_foca.mp4",
    "cena": "cena06_foca",
    "inicio": 39.66,
    "fim": 48.16,
-   "entrada": 30.888,
-   "velocidade": 0.92,
+   "entrada": 0.2,
+   "velocidade": 1.0,
    "zoom": [
     1.04,
     1.0
@@ -134,8 +134,8 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/cenas/a11_bolinha_neve.mp4",
-   "cena": "a11_bolinha_neve",
+   "clip": "../../midia/cenas/foca_deitada.mp4",
+   "cena": "foca_deitada",
    "inicio": 53.6,
    "fim": 58.02,
    "entrada": 0.2,
@@ -302,11 +302,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/cenas/a04_patinacao.mp4",
-   "cena": "a04_patinacao",
+   "clip": "../../midia/cenas/pulo_gelo.mp4",
+   "cena": "pulo_gelo",
    "inicio": 114.26,
    "fim": 118.4,
-   "entrada": 3.67,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
