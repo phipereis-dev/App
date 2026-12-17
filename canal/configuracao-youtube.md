@@ -73,9 +73,9 @@ Playlists longas mantêm a criança assistindo, e isso é o que mais faz o canal
 
 ## Modelo de vídeo: Amigos do Polo
 
-**Título** (até 100 caracteres; o mais importante vai no começo):
+**Título:** padrão do canal, aprovado pelo usuário e igual ao do Mundo Bita: `Tio Cartola - <nome da música> [ clipe infantil ]`
 ```
-Amigos do Polo 🐧 Música Infantil dos Animais do Polo Sul | Tio Cartola
+Tio Cartola - Amigos do Polo [ clipe infantil ]
 ```
 
 **Descrição:**
