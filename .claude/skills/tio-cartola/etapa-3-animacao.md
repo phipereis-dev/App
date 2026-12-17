@@ -43,3 +43,30 @@ Avoid: text, logos, extra characters, design changes, distorted faces, sudden ca
 |---|---|---|---|---|---|---|---|---|
 
 Nomeie os arquivos que a pessoa vai gerar como `cena_NN.mp4`. A edição depende desse nome.
+
+## Gerador usado: Google Flow (Veo)
+A pessoa gera os clipes no **Flow** (labs.google/flow). Adapte os prompts assim:
+
+- **Duração fixa de 8 s por clipe.** A 88 BPM, um verso dura 2,73 s e dois versos 5,45 s. Então **1 clipe = 2 versos do mesmo assunto + alças** (cabe nos 8 s). A edição usa só o trecho certo. Exceção: um clipe só para um verso de acento (revelação, susto).
+- **Personagem igual em todos os clipes:** use **"Ingredientes para vídeo"** com as imagens das fichas aprovadas (personagem e cenário) como ingredientes. Não descreva o personagem de um jeito diferente do que está na ficha.
+- **Emenda perfeita:** use **"Frames para vídeo"**. O **quadro final** de um clipe vira o **quadro inicial** do próximo (exporte o último quadro com FFmpeg e envie). É a melhor forma de a edição não parecer cortada.
+- **Estender:** a ponte (plano longo de suspense) pode ser feita com **Estender** a partir do clipe anterior.
+- **Áudio do Veo:** o Flow gera som junto. Peça sempre **"no music, no dialogue, no singing"**. Só efeitos de ambiente, se for o caso. Na edição o áudio do clipe é descartado e fica só a música.
+- **Sem texto:** termine o prompt com "no text, no subtitles, no logos". O Veo às vezes escreve na tela.
+- **Proporção:** 16:9 (paisagem). Para o corte vertical, a edição recorta o centro, então **mantenha o personagem no terço central** (escreva "character centered" no prompt).
+- **Prompt em inglês**, no formato do modelo acima. Inclua o estilo completo em todo prompt, porque o Flow não "lembra" o estilo entre gerações.
+- **Nome dos arquivos ao baixar:** `cena_NN.mp4` (NN = número da cena na tabela).
+
+Modelo para o Flow:
+```
+[Ingredients: <ficha personagem>, <ficha cenário>]
+Children's 2D cartoon music video shot, 8 seconds, 16:9, character centered.
+0–1s: <início, igual ao fim do clipe anterior>.
+1–4s: <ação do verso 1, ação principal em ~X s, dancing to an 88 BPM beat>.
+4–7s: <ação do verso 2>.
+7–8s: <final que prepara a próxima cena / transição desenhada>.
+Camera: <movimento suave>.
+Style: thick dark outlines, bold saturated flat colors, soft cel shading, big expressive eyes, squash and stretch, smooth animation, same design as the ingredient images.
+Audio: no music, no dialogue, no singing.
+No text, no subtitles, no logos.
+```
