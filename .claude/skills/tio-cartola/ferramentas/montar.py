@@ -50,8 +50,8 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Legenda,{fonte},{tam},&H0000E6FF,&H00FFFFFF,&H00301A1A,&H80000000,-1,0,0,0,100,100,1,0,1,{max(3,int(H*0.005))},2,2,40,40,{int(H*0.09)},1
-Style: Onoma,{fonte},{int(tam*1.8)},&H00FFFFFF,&H00FFFFFF,&H00301A1A,&H00000000,-1,0,0,0,100,100,2,-6,1,{max(4,int(H*0.007))},3,5,0,0,0,1
+Style: Legenda,{fonte},{tam},&H0000E6FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,{max(3,int(H*0.006))},2,2,40,40,{int(H*0.09)},1
+Style: Onoma,{fonte},{int(tam*1.8)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,-6,1,{max(4,int(H*0.007))},3,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -59,7 +59,21 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     linhas = []
     for l in edl.get("legendas", []):
         # entra com um "pop" curto (escala 85%→100% em 120 ms)
-        txt = r"{\fscx85\fscy85\t(0,120,\fscx100\fscy100)}" + l["texto"].upper()
+        pop = r"{\fscx85\fscy85\t(0,120,\fscx100\fscy100)}"
+        if l.get("palavras"):
+            # karaokê palavra por palavra: branca → amarela quando é cantada
+            # palavras = [[inicio_s, "PALAVRA"], ...] em tempo da música
+            pal = l["palavras"]
+            partes = []
+            ini = l["inicio"]
+            if pal[0][0] > ini:
+                partes.append(rf"{{\k{int(round((pal[0][0] - ini) * 100))}}}")
+            for k, (t, w) in enumerate(pal):
+                fim = pal[k + 1][0] if k + 1 < len(pal) else min(l["fim"], t + 0.8)
+                partes.append(rf"{{\kf{max(1, int(round((fim - t) * 100)))}}}{w.upper()} ")
+            txt = pop + "".join(partes).rstrip()
+        else:
+            txt = pop + l["texto"].upper()
         linhas.append(f"Dialogue: 0,{ass_time(l['inicio'])},{ass_time(l['fim'])},Legenda,,0,0,0,,{txt}")
     for o in edl.get("onomatopeias", []):
         x, y = int(o.get("x", 0.5) * W), int(o.get("y", 0.3) * H)
@@ -134,8 +148,11 @@ def main():
     ass = os.path.join(tmp, "legendas.ass")
     gerar_ass(edl, W, H, ass)
     ini0 = P[0]["inicio"]
+    total = ini0 + acum
+    ff = float(edl.get("fade_final", 0))
+    fade = f",fade=t=out:st={total - ff:.3f}:d={ff:.3f}" if ff > 0 else ""
     filtros.append(f"{ult}tpad=start_duration={ini0}:color=black,"
-                   f"subtitles='{ass}'[vout]")
+                   f"subtitles='{ass}'{fade},format=yuv420p[vout]")
     saida = rel(edl.get("saida", "clipe_v01.mp4"))
     if a.rascunho:
         saida = saida.replace(".mp4", "_rascunho.mp4")

@@ -1,0 +1,1605 @@
+{
+ "musica": "../../midia/Amigos_do_Polo.m4a",
+ "saida": "../../renders/amigos_do_polo_v5.mp4",
+ "largura": 1280,
+ "altura": 720,
+ "fps": 24,
+ "fonte": "Fredoka",
+ "fade_final": 1.0,
+ "planos": [
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "cena01",
+   "inicio": 0.0,
+   "fim": 5.2,
+   "entrada": 0.0,
+   "velocidade": 0.869,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "gorro",
+   "inicio": 5.2,
+   "fim": 14.42,
+   "entrada": 5.276,
+   "velocidade": 0.84,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "brr",
+   "inicio": 14.42,
+   "fim": 17.92,
+   "entrada": 13.8,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "N5_danca",
+   "inicio": 17.92,
+   "fim": 22.32,
+   "entrada": 48.0,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "N2_pinguins",
+   "inicio": 22.32,
+   "fim": 31.12,
+   "entrada": 150.484,
+   "velocidade": 0.89,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "cena05_pinguim",
+   "inicio": 31.12,
+   "fim": 36.08,
+   "entrada": 25.14,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a04_patinacao",
+   "inicio": 36.08,
+   "fim": 39.66,
+   "entrada": 90.7,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "cena06_foca",
+   "inicio": 39.66,
+   "fim": 48.16,
+   "entrada": 30.888,
+   "velocidade": 0.92,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a05_treno_foca",
+   "inicio": 48.16,
+   "fim": 53.6,
+   "entrada": 99.3,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a11_bolinha_neve",
+   "inicio": 53.6,
+   "fim": 58.02,
+   "entrada": 145.28,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a10_trenzinho",
+   "inicio": 58.02,
+   "fim": 62.16,
+   "entrada": 133.4,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a01_treno_pinguins",
+   "inicio": 62.16,
+   "fim": 66.72,
+   "entrada": 39.5,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "brr",
+   "inicio": 66.72,
+   "fim": 70.3,
+   "entrada": 18.02,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "N5_danca",
+   "inicio": 70.3,
+   "fim": 74.56,
+   "entrada": 51.44,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "N4_cauda_baleia",
+   "inicio": 74.56,
+   "fim": 79.82,
+   "entrada": 73.6,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a02_baleia",
+   "inicio": 79.82,
+   "fim": 84.1,
+   "entrada": 56.5,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a03_albatroz",
+   "inicio": 84.1,
+   "fim": 92.46,
+   "entrada": 65.089,
+   "velocidade": 0.924,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a07_barco",
+   "inicio": 92.46,
+   "fim": 100.8,
+   "entrada": 116.389,
+   "velocidade": 0.926,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a06_balao",
+   "inicio": 100.8,
+   "fim": 109.82,
+   "entrada": 107.78,
+   "velocidade": 0.869,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a09_surfe",
+   "inicio": 109.82,
+   "fim": 114.26,
+   "entrada": 82.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a04_patinacao",
+   "inicio": 114.26,
+   "fim": 118.4,
+   "entrada": 94.36,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a08_boneco_neve",
+   "inicio": 118.4,
+   "fim": 127.56,
+   "entrada": 124.877,
+   "velocidade": 0.846,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a10_trenzinho",
+   "inicio": 127.56,
+   "fim": 131.86,
+   "entrada": 136.9,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a01_treno_pinguins",
+   "inicio": 131.86,
+   "fim": 136.46,
+   "entrada": 42.6,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "brr",
+   "inicio": 136.46,
+   "fim": 140.0,
+   "entrada": 13.8,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "N5_danca",
+   "inicio": 140.0,
+   "fim": 144.3,
+   "entrada": 48.0,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a02_baleia",
+   "inicio": 144.3,
+   "fim": 149.18,
+   "entrada": 59.42,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a09_surfe",
+   "inicio": 149.18,
+   "fim": 153.92,
+   "entrada": 85.16,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "brr",
+   "inicio": 153.92,
+   "fim": 157.58,
+   "entrada": 17.94,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "a12_aurora",
+   "inicio": 157.58,
+   "fim": 166.36,
+   "entrada": 159.082,
+   "velocidade": 0.881,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/polo_montagem_v4.mp4",
+   "cena": "encerramento",
+   "inicio": 166.36,
+   "fim": 171.63,
+   "entrada": 167.573,
+   "velocidade": 0.82,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  }
+ ],
+ "legendas": [
+  {
+   "inicio": 5.05,
+   "fim": 9.68,
+   "texto": "Vem, vem, vem, põe o gorro e vem comigo",
+   "palavras": [
+    [
+     5.2,
+     "Vem,"
+    ],
+    [
+     6.12,
+     "vem,"
+    ],
+    [
+     6.54,
+     "vem,"
+    ],
+    [
+     7.18,
+     "põe"
+    ],
+    [
+     7.42,
+     "o"
+    ],
+    [
+     7.7,
+     "gorro"
+    ],
+    [
+     8.04,
+     "e"
+    ],
+    [
+     8.2,
+     "vem"
+    ],
+    [
+     8.36,
+     "comigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 9.629999999999999,
+   "fim": 14.32,
+   "texto": "Lá no Polo Sul cada bicho é um amigo",
+   "palavras": [
+    [
+     9.78,
+     "Lá"
+    ],
+    [
+     10.08,
+     "no"
+    ],
+    [
+     10.3,
+     "Polo"
+    ],
+    [
+     10.86,
+     "Sul"
+    ],
+    [
+     11.2,
+     "cada"
+    ],
+    [
+     11.88,
+     "bicho"
+    ],
+    [
+     12.26,
+     "é"
+    ],
+    [
+     12.66,
+     "um"
+    ],
+    [
+     13.04,
+     "amigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 14.27,
+   "fim": 17.82,
+   "texto": "Brr, brr, brr, que friozinho bom",
+   "palavras": [
+    [
+     14.42,
+     "Brr,"
+    ],
+    [
+     14.9,
+     "brr,"
+    ],
+    [
+     15.38,
+     "brr,"
+    ],
+    [
+     15.86,
+     "que"
+    ],
+    [
+     16.22,
+     "friozinho"
+    ],
+    [
+     17.3,
+     "bom"
+    ]
+   ]
+  },
+  {
+   "inicio": 17.770000000000003,
+   "fim": 22.22,
+   "texto": "Cada um tem seu jeito, cada um tem seu som",
+   "palavras": [
+    [
+     17.92,
+     "Cada"
+    ],
+    [
+     18.43,
+     "um"
+    ],
+    [
+     18.68,
+     "tem"
+    ],
+    [
+     19.06,
+     "seu"
+    ],
+    [
+     19.44,
+     "jeito,"
+    ],
+    [
+     20.2,
+     "cada"
+    ],
+    [
+     20.71,
+     "um"
+    ],
+    [
+     20.96,
+     "tem"
+    ],
+    [
+     21.34,
+     "seu"
+    ],
+    [
+     21.72,
+     "som"
+    ]
+   ]
+  },
+  {
+   "inicio": 22.17,
+   "fim": 27.8,
+   "texto": "Quem anda de terno sem ir trabalhar?",
+   "palavras": [
+    [
+     22.32,
+     "Quem"
+    ],
+    [
+     22.94,
+     "anda"
+    ],
+    [
+     23.57,
+     "de"
+    ],
+    [
+     23.88,
+     "terno"
+    ],
+    [
+     24.66,
+     "sem"
+    ],
+    [
+     25.13,
+     "ir"
+    ],
+    [
+     25.44,
+     "trabalhar?"
+    ]
+   ]
+  },
+  {
+   "inicio": 30.970000000000002,
+   "fim": 35.8,
+   "texto": "É o pinguim, que adora escorregar",
+   "palavras": [
+    [
+     31.76,
+     "É"
+    ],
+    [
+     32.06,
+     "o"
+    ],
+    [
+     32.38,
+     "pinguim,"
+    ],
+    [
+     33.24,
+     "que"
+    ],
+    [
+     33.6,
+     "adora"
+    ],
+    [
+     34.5,
+     "escorregar"
+    ]
+   ]
+  },
+  {
+   "inicio": 35.93,
+   "fim": 39.559999999999995,
+   "texto": "É o pinguim, que adora escorregar",
+   "palavras": [
+    [
+     36.1,
+     "É"
+    ],
+    [
+     36.2,
+     "o"
+    ],
+    [
+     36.56,
+     "pinguim,"
+    ],
+    [
+     37.74,
+     "que"
+    ],
+    [
+     37.96,
+     "adora"
+    ],
+    [
+     38.36,
+     "escorregar"
+    ]
+   ]
+  },
+  {
+   "inicio": 39.51,
+   "fim": 45.4,
+   "texto": "E quem tem bigode e dorme no chão gelado?",
+   "palavras": [
+    [
+     39.66,
+     "E"
+    ],
+    [
+     39.81,
+     "quem"
+    ],
+    [
+     40.41,
+     "tem"
+    ],
+    [
+     40.86,
+     "bigode"
+    ],
+    [
+     41.76,
+     "e"
+    ],
+    [
+     41.91,
+     "dorme"
+    ],
+    [
+     42.65,
+     "no"
+    ],
+    [
+     42.95,
+     "chão"
+    ],
+    [
+     43.55,
+     "gelado?"
+    ]
+   ]
+  },
+  {
+   "inicio": 48.01,
+   "fim": 53.4,
+   "texto": "É a foca gordinha",
+   "palavras": [
+    [
+     49.02,
+     "É"
+    ],
+    [
+     49.84,
+     "a"
+    ],
+    [
+     50.52,
+     "foca"
+    ],
+    [
+     50.68,
+     "gordinha"
+    ]
+   ]
+  },
+  {
+   "inicio": 53.45,
+   "fim": 57.4,
+   "texto": "Deitada de lado",
+   "palavras": [
+    [
+     54.1,
+     "Deitada"
+    ],
+    [
+     54.92,
+     "de"
+    ],
+    [
+     55.74,
+     "lado"
+    ]
+   ]
+  },
+  {
+   "inicio": 57.870000000000005,
+   "fim": 62.059999999999995,
+   "texto": "Vem, vem, vem, põe o gorro e vem comigo",
+   "palavras": [
+    [
+     58.02,
+     "Vem,"
+    ],
+    [
+     58.48,
+     "vem,"
+    ],
+    [
+     58.98,
+     "vem,"
+    ],
+    [
+     59.56,
+     "põe"
+    ],
+    [
+     59.82,
+     "o"
+    ],
+    [
+     60.04,
+     "gorro"
+    ],
+    [
+     60.46,
+     "e"
+    ],
+    [
+     60.58,
+     "vem"
+    ],
+    [
+     60.72,
+     "comigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 62.01,
+   "fim": 66.62,
+   "texto": "Lá no Polo Sul cada bicho é um amigo",
+   "palavras": [
+    [
+     62.16,
+     "Lá"
+    ],
+    [
+     62.48,
+     "no"
+    ],
+    [
+     62.7,
+     "Polo"
+    ],
+    [
+     63.22,
+     "Sul"
+    ],
+    [
+     63.62,
+     "cada"
+    ],
+    [
+     64.26,
+     "bicho"
+    ],
+    [
+     64.62,
+     "é"
+    ],
+    [
+     65.0,
+     "um"
+    ],
+    [
+     65.4,
+     "amigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 66.57,
+   "fim": 70.2,
+   "texto": "Brr, brr, brr, que friozinho bom",
+   "palavras": [
+    [
+     66.72,
+     "Brr,"
+    ],
+    [
+     67.21,
+     "brr,"
+    ],
+    [
+     67.71,
+     "brr,"
+    ],
+    [
+     68.2,
+     "que"
+    ],
+    [
+     68.58,
+     "friozinho"
+    ],
+    [
+     69.69,
+     "bom"
+    ]
+   ]
+  },
+  {
+   "inicio": 70.14999999999999,
+   "fim": 74.46000000000001,
+   "texto": "Cada um tem seu jeito, cada um tem seu som",
+   "palavras": [
+    [
+     70.3,
+     "Cada"
+    ],
+    [
+     70.8,
+     "um"
+    ],
+    [
+     71.05,
+     "tem"
+    ],
+    [
+     71.42,
+     "seu"
+    ],
+    [
+     71.79,
+     "jeito,"
+    ],
+    [
+     72.54,
+     "cada"
+    ],
+    [
+     73.03,
+     "um"
+    ],
+    [
+     73.28,
+     "tem"
+    ],
+    [
+     73.65,
+     "seu"
+    ],
+    [
+     74.03,
+     "som"
+    ]
+   ]
+  },
+  {
+   "inicio": 74.41,
+   "fim": 79.72,
+   "texto": "Quem é que solta água igual chafariz?",
+   "palavras": [
+    [
+     74.56,
+     "Quem"
+    ],
+    [
+     75.21,
+     "é"
+    ],
+    [
+     75.37,
+     "que"
+    ],
+    [
+     75.85,
+     "solta"
+    ],
+    [
+     76.66,
+     "água"
+    ],
+    [
+     77.3,
+     "igual"
+    ],
+    [
+     78.11,
+     "chafariz?"
+    ]
+   ]
+  },
+  {
+   "inicio": 79.66999999999999,
+   "fim": 84.0,
+   "texto": "É a baleia, grandona e feliz",
+   "palavras": [
+    [
+     79.82,
+     "É"
+    ],
+    [
+     80.16,
+     "a"
+    ],
+    [
+     80.5,
+     "baleia,"
+    ],
+    [
+     81.56,
+     "grandona"
+    ],
+    [
+     82.26,
+     "e"
+    ],
+    [
+     82.58,
+     "feliz"
+    ]
+   ]
+  },
+  {
+   "inicio": 83.94999999999999,
+   "fim": 88.16000000000001,
+   "texto": "E lá no alto, quem voa sem cansar?",
+   "palavras": [
+    [
+     84.1,
+     "E"
+    ],
+    [
+     84.25,
+     "lá"
+    ],
+    [
+     84.55,
+     "no"
+    ],
+    [
+     84.85,
+     "alto,"
+    ],
+    [
+     85.6,
+     "quem"
+    ],
+    [
+     86.19,
+     "voa"
+    ],
+    [
+     86.64,
+     "sem"
+    ],
+    [
+     87.09,
+     "cansar?"
+    ]
+   ]
+  },
+  {
+   "inicio": 88.11,
+   "fim": 92.36,
+   "texto": "O albatroz, que abre as asas pra planar",
+   "palavras": [
+    [
+     88.26,
+     "O"
+    ],
+    [
+     88.54,
+     "albatroz,"
+    ],
+    [
+     89.6,
+     "que"
+    ],
+    [
+     89.98,
+     "abre"
+    ],
+    [
+     90.2,
+     "as"
+    ],
+    [
+     90.6,
+     "asas"
+    ],
+    [
+     90.86,
+     "pra"
+    ],
+    [
+     91.2,
+     "planar"
+    ]
+   ]
+  },
+  {
+   "inicio": 92.30999999999999,
+   "fim": 100.7,
+   "texto": "Glub, glub, lá no mar",
+   "palavras": [
+    [
+     94.76,
+     "Glub,"
+    ],
+    [
+     95.8,
+     "glub,"
+    ],
+    [
+     96.86,
+     "lá"
+    ],
+    [
+     98.5,
+     "no"
+    ],
+    [
+     99.12,
+     "mar"
+    ]
+   ]
+  },
+  {
+   "inicio": 100.64999999999999,
+   "fim": 106.8,
+   "texto": "Fiu, fiu, vento a soprar",
+   "palavras": [
+    [
+     101.46,
+     "Fiu,"
+    ],
+    [
+     102.48,
+     "fiu,"
+    ],
+    [
+     103.78,
+     "vento"
+    ],
+    [
+     104.78,
+     "a"
+    ],
+    [
+     105.16,
+     "soprar"
+    ]
+   ]
+  },
+  {
+   "inicio": 109.66999999999999,
+   "fim": 114.16000000000001,
+   "texto": "Fiu, fiu, vento a soprar",
+   "palavras": [
+    [
+     109.9,
+     "Fiu,"
+    ],
+    [
+     111.16,
+     "fiu,"
+    ],
+    [
+     112.34,
+     "vento"
+    ],
+    [
+     112.76,
+     "a"
+    ],
+    [
+     113.04,
+     "soprar"
+    ]
+   ]
+  },
+  {
+   "inicio": 114.11,
+   "fim": 118.30000000000001,
+   "texto": "Plof, plof, no gelo vou pular",
+   "palavras": [
+    [
+     114.56,
+     "Plof,"
+    ],
+    [
+     115.26,
+     "plof,"
+    ],
+    [
+     116.3,
+     "no"
+    ],
+    [
+     116.5,
+     "gelo"
+    ],
+    [
+     117.0,
+     "vou"
+    ],
+    [
+     117.32,
+     "pular"
+    ]
+   ]
+  },
+  {
+   "inicio": 118.25,
+   "fim": 121.8,
+   "texto": "Brr, brr",
+   "palavras": [
+    [
+     118.4,
+     "Brr,"
+    ],
+    [
+     119.89,
+     "brr"
+    ]
+   ]
+  },
+  {
+   "inicio": 122.94999999999999,
+   "fim": 127.44,
+   "texto": "Hora de voltar",
+   "palavras": [
+    [
+     123.3,
+     "Hora"
+    ],
+    [
+     124.1,
+     "de"
+    ],
+    [
+     124.82,
+     "voltar"
+    ]
+   ]
+  },
+  {
+   "inicio": 127.41,
+   "fim": 131.76000000000002,
+   "texto": "Vem, vem, vem, põe o gorro e vem comigo",
+   "palavras": [
+    [
+     127.7,
+     "Vem,"
+    ],
+    [
+     128.08,
+     "vem,"
+    ],
+    [
+     128.48,
+     "vem,"
+    ],
+    [
+     129.14,
+     "põe"
+    ],
+    [
+     129.54,
+     "o"
+    ],
+    [
+     129.76,
+     "gorro"
+    ],
+    [
+     130.12,
+     "e"
+    ],
+    [
+     130.24,
+     "vem"
+    ],
+    [
+     130.42,
+     "comigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 131.71,
+   "fim": 136.36,
+   "texto": "Lá no Polo Sul cada bicho é um amigo",
+   "palavras": [
+    [
+     131.86,
+     "Lá"
+    ],
+    [
+     132.14,
+     "no"
+    ],
+    [
+     132.38,
+     "Polo"
+    ],
+    [
+     132.94,
+     "Sul"
+    ],
+    [
+     133.28,
+     "cada"
+    ],
+    [
+     133.96,
+     "bicho"
+    ],
+    [
+     134.36,
+     "é"
+    ],
+    [
+     134.66,
+     "um"
+    ],
+    [
+     135.12,
+     "amigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 136.31,
+   "fim": 139.9,
+   "texto": "Brr, brr, brr, que friozinho bom",
+   "palavras": [
+    [
+     136.46,
+     "Brr,"
+    ],
+    [
+     136.95,
+     "brr,"
+    ],
+    [
+     137.44,
+     "brr,"
+    ],
+    [
+     137.94,
+     "que"
+    ],
+    [
+     138.3,
+     "friozinho"
+    ],
+    [
+     139.41,
+     "bom"
+    ]
+   ]
+  },
+  {
+   "inicio": 139.85,
+   "fim": 144.20000000000002,
+   "texto": "Cada um tem seu jeito, cada um tem seu som",
+   "palavras": [
+    [
+     140.0,
+     "Cada"
+    ],
+    [
+     140.5,
+     "um"
+    ],
+    [
+     140.75,
+     "tem"
+    ],
+    [
+     141.12,
+     "seu"
+    ],
+    [
+     141.49,
+     "jeito,"
+    ],
+    [
+     142.24,
+     "cada"
+    ],
+    [
+     142.73,
+     "um"
+    ],
+    [
+     142.98,
+     "tem"
+    ],
+    [
+     143.35,
+     "seu"
+    ],
+    [
+     143.73,
+     "som"
+    ]
+   ]
+  },
+  {
+   "inicio": 144.15,
+   "fim": 149.08,
+   "texto": "Vem, vem, vem, põe o gorro e vem comigo",
+   "palavras": [
+    [
+     144.3,
+     "Vem,"
+    ],
+    [
+     145.62,
+     "vem,"
+    ],
+    [
+     146.12,
+     "vem,"
+    ],
+    [
+     146.48,
+     "põe"
+    ],
+    [
+     147.0,
+     "o"
+    ],
+    [
+     147.26,
+     "gorro"
+    ],
+    [
+     147.56,
+     "e"
+    ],
+    [
+     148.04,
+     "vem"
+    ],
+    [
+     148.26,
+     "comigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 149.03,
+   "fim": 153.82,
+   "texto": "Lá no Polo Sul cada bicho é um amigo",
+   "palavras": [
+    [
+     149.18,
+     "Lá"
+    ],
+    [
+     149.72,
+     "no"
+    ],
+    [
+     149.92,
+     "Polo"
+    ],
+    [
+     150.36,
+     "Sul"
+    ],
+    [
+     150.8,
+     "cada"
+    ],
+    [
+     151.38,
+     "bicho"
+    ],
+    [
+     152.08,
+     "é"
+    ],
+    [
+     152.14,
+     "um"
+    ],
+    [
+     152.38,
+     "amigo"
+    ]
+   ]
+  },
+  {
+   "inicio": 153.76999999999998,
+   "fim": 157.48000000000002,
+   "texto": "Brr, brr, brr, que friozinho bom",
+   "palavras": [
+    [
+     153.92,
+     "Brr,"
+    ],
+    [
+     154.24,
+     "brr,"
+    ],
+    [
+     154.32,
+     "brr,"
+    ],
+    [
+     155.74,
+     "que"
+    ],
+    [
+     155.74,
+     "friozinho"
+    ],
+    [
+     156.74,
+     "bom"
+    ]
+   ]
+  },
+  {
+   "inicio": 157.43,
+   "fim": 163.8,
+   "texto": "Cada um tem seu jeito, cada um tem seu som",
+   "palavras": [
+    [
+     157.58,
+     "Cada"
+    ],
+    [
+     158.24,
+     "um"
+    ],
+    [
+     158.57,
+     "tem"
+    ],
+    [
+     159.06,
+     "seu"
+    ],
+    [
+     159.55,
+     "jeito,"
+    ],
+    [
+     160.54,
+     "cada"
+    ],
+    [
+     161.19,
+     "um"
+    ],
+    [
+     161.52,
+     "tem"
+    ],
+    [
+     162.01,
+     "seu"
+    ],
+    [
+     162.51,
+     "som"
+    ]
+   ]
+  }
+ ],
+ "onomatopeias": [
+  {
+   "inicio": 14.5,
+   "fim": 17.6,
+   "texto": "BRR!",
+   "x": 0.78,
+   "y": 0.28
+  },
+  {
+   "inicio": 92.5,
+   "fim": 95.5,
+   "texto": "GLUB!",
+   "x": 0.8,
+   "y": 0.3
+  },
+  {
+   "inicio": 100.9,
+   "fim": 103.5,
+   "texto": "FIU!",
+   "x": 0.2,
+   "y": 0.3
+  },
+  {
+   "inicio": 114.3,
+   "fim": 116.8,
+   "texto": "PLOF!",
+   "x": 0.8,
+   "y": 0.3
+  }
+ ]
+}

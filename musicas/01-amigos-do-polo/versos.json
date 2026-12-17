@@ -1,0 +1,194 @@
+[
+ {
+  "n": 1,
+  "inicio": 5.2,
+  "fim_canto": 9.4,
+  "texto": "Vem, vem, vem, põe o gorro e vem comigo"
+ },
+ {
+  "n": 2,
+  "inicio": 9.78,
+  "fim_canto": 13.82,
+  "texto": "Lá no Polo Sul cada bicho é um amigo"
+ },
+ {
+  "n": 3,
+  "inicio": 14.42,
+  "fim_canto": 17.66,
+  "texto": "Brr, brr, brr, que friozinho bom"
+ },
+ {
+  "n": 4,
+  "inicio": 17.92,
+  "fim_canto": 22.1,
+  "texto": "Cada um tem seu jeito, cada um tem seu som"
+ },
+ {
+  "n": 5,
+  "inicio": 22.32,
+  "fim_canto": 27.0,
+  "texto": "Quem anda de terno sem ir trabalhar?"
+ },
+ {
+  "n": 6,
+  "inicio": 31.12,
+  "fim_canto": 35.0,
+  "texto": "É o pinguim, que adora escorregar"
+ },
+ {
+  "n": 7,
+  "inicio": 36.08,
+  "fim_canto": 39.4,
+  "texto": "É o pinguim, que adora escorregar"
+ },
+ {
+  "n": 8,
+  "inicio": 39.66,
+  "fim_canto": 44.6,
+  "texto": "E quem tem bigode e dorme no chão gelado?"
+ },
+ {
+  "n": 9,
+  "inicio": 48.16,
+  "fim_canto": 52.6,
+  "texto": "É a foca gordinha"
+ },
+ {
+  "n": 10,
+  "inicio": 53.6,
+  "fim_canto": 56.6,
+  "texto": "Deitada de lado"
+ },
+ {
+  "n": 11,
+  "inicio": 58.02,
+  "fim_canto": 61.74,
+  "texto": "Vem, vem, vem, põe o gorro e vem comigo"
+ },
+ {
+  "n": 12,
+  "inicio": 62.16,
+  "fim_canto": 66.18,
+  "texto": "Lá no Polo Sul cada bicho é um amigo"
+ },
+ {
+  "n": 13,
+  "inicio": 66.72,
+  "fim_canto": 70.06,
+  "texto": "Brr, brr, brr, que friozinho bom"
+ },
+ {
+  "n": 14,
+  "inicio": 70.3,
+  "fim_canto": 74.4,
+  "texto": "Cada um tem seu jeito, cada um tem seu som"
+ },
+ {
+  "n": 15,
+  "inicio": 74.56,
+  "fim_canto": 79.56,
+  "texto": "Quem é que solta água igual chafariz?"
+ },
+ {
+  "n": 16,
+  "inicio": 79.82,
+  "fim_canto": 83.46,
+  "texto": "É a baleia, grandona e feliz"
+ },
+ {
+  "n": 17,
+  "inicio": 84.1,
+  "fim_canto": 88.14,
+  "texto": "E lá no alto, quem voa sem cansar?"
+ },
+ {
+  "n": 18,
+  "inicio": 88.26,
+  "fim_canto": 92.2,
+  "texto": "O albatroz, que abre as asas pra planar"
+ },
+ {
+  "n": 19,
+  "inicio": 92.46,
+  "fim_canto": 100.0,
+  "texto": "Glub, glub, lá no mar"
+ },
+ {
+  "n": 20,
+  "inicio": 100.8,
+  "fim_canto": 106.0,
+  "texto": "Fiu, fiu, vento a soprar"
+ },
+ {
+  "n": 21,
+  "inicio": 109.82,
+  "fim_canto": 113.5,
+  "texto": "Fiu, fiu, vento a soprar"
+ },
+ {
+  "n": 22,
+  "inicio": 114.26,
+  "fim_canto": 118.0,
+  "texto": "Plof, plof, no gelo vou pular"
+ },
+ {
+  "n": 23,
+  "inicio": 118.4,
+  "fim_canto": 121.0,
+  "texto": "Brr, brr"
+ },
+ {
+  "n": 24,
+  "inicio": 123.1,
+  "fim_canto": 126.64,
+  "texto": "Hora de voltar"
+ },
+ {
+  "n": 25,
+  "inicio": 127.56,
+  "fim_canto": 131.4,
+  "texto": "Vem, vem, vem, põe o gorro e vem comigo"
+ },
+ {
+  "n": 26,
+  "inicio": 131.86,
+  "fim_canto": 135.86,
+  "texto": "Lá no Polo Sul cada bicho é um amigo"
+ },
+ {
+  "n": 27,
+  "inicio": 136.46,
+  "fim_canto": 139.78,
+  "texto": "Brr, brr, brr, que friozinho bom"
+ },
+ {
+  "n": 28,
+  "inicio": 140.0,
+  "fim_canto": 144.1,
+  "texto": "Cada um tem seu jeito, cada um tem seu som"
+ },
+ {
+  "n": 29,
+  "inicio": 144.3,
+  "fim_canto": 148.8,
+  "texto": "Vem, vem, vem, põe o gorro e vem comigo"
+ },
+ {
+  "n": 30,
+  "inicio": 149.18,
+  "fim_canto": 153.46,
+  "texto": "Lá no Polo Sul cada bicho é um amigo"
+ },
+ {
+  "n": 31,
+  "inicio": 153.92,
+  "fim_canto": 157.26,
+  "texto": "Brr, brr, brr, que friozinho bom"
+ },
+ {
+  "n": 32,
+  "inicio": 157.58,
+  "fim_canto": 163.0,
+  "texto": "Cada um tem seu jeito, cada um tem seu som"
+ }
+]
