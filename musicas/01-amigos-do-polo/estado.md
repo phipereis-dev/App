@@ -1,6 +1,6 @@
 # Estado: 01 "Amigos do Polo"
 
-- **Etapa atual:** 4 (edição). **v8 renderizada** (`renders/amigos_do_polo_v8.mp4`: v7 + legenda com bolinha, fora do git), **aguardando a opinião do usuário**.
+- **Etapa atual:** 4 (edição). **v8 renderizada** (`renders/amigos_do_polo_v8.mp4`: v7 + legenda com bolinha, fora do git), **APROVADA pelo usuário (dez/2026)**. É a base da edição deste clipe e o modelo para os próximos.
 - **v6:**
   - versos medidos com o Whisper (`versos.json`);
   - cada bicho no verso dele, sem cena repetida em sequência;

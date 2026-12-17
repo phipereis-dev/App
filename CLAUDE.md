@@ -21,10 +21,10 @@ Este arquivo traz todo o contexto do projeto, vindo da conversa no app Claude (d
 - O Claude escreve as letras, os prompts, os roteiros, e faz a edição e montagem dos vídeos.
 - O usuário fala português do Brasil e usa o celular (Android). Respostas curtas e diretas.
 
-## Nome do canal (pendente)
+## Nome do canal (decidido: Tio Cartola)
 
 - O personagem se chama **Tio Cartola**, e o canal deve ter o mesmo nome. Foi escolhido depois de descartar "Mestre Cartola" e "Tio Bento" (o Bento e Totó é um canal infantil gigante e o nome conflitaria).
-- ⚠️ **Pendente:** a vinheta "Tremendão" (o arquivo `audio/Tremendao_vinheta.mp3`) termina com "…no Tremendão!". É preciso confirmar com o usuário se o canal vai se chamar Tremendão ou se a vinheta será gerada de novo com "Tio Cartola".
+- ✅ **Decidido (dez/2026):** o canal se chama **Tio Cartola**. A vinheta antiga "Tremendão" (`audio/Tremendao_vinheta.mp3`), que termina com "…no Tremendão!", **não será usada**: a vinheta deve ser gerada de novo com "Tio Cartola".
 
 ## Personagem: Tio Cartola
 
@@ -241,7 +241,7 @@ O script `montagem/monta.py` reproduz essa versão. Ajuste os caminhos antes de 
 On a bright colorful background with soft rainbow swirls, music notes and golden stars spinning around, Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal patchwork magic top hat firmly on his head the whole time (he never takes it off), red and white striped scarf, jumps into the center of the screen in a burst of golden sparkles holding his small wooden guitar, lands with a bouncy pose, strums the guitar once and winks at the camera. His curly hair and scarf bounce with the movement. Empty space at the bottom of the screen for the title. Fast, energetic, fluid animation, constant motion, not static. His mouth stays closed with a gentle happy smile, he is not singing and not talking. No dialogue, no speech. Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines, fun kids TV show intro
 ```
 
-- **Vinheta "Tremendão":** tem 18 s e 112 BPM. A letra:
+- **Vinheta "Tremendão" (descartada, o canal é Tio Cartola):** tem 18 s e 112 BPM. A letra:
 
 ```
 [Verse] Basta você imaginar / Pra viajar / Abra os olhos pra ver / Vem se divertir e aprender
@@ -282,9 +282,9 @@ Wide background illustration, no characters. A cheerful Antarctic landscape: smo
 
 ## Pendências
 
-1. Decidir o nome do canal (Tio Cartola ou Tremendão) e ajustar a vinheta.
+1. ~~Decidir o nome do canal~~ Decidido: **Tio Cartola**. Falta gerar a vinheta nova no Flow Music ("Basta você imaginar… no Tio Cartola!").
 2. Gerar a Cena B da abertura e montar a abertura com o letreiro.
-3. ~~Pegar o tempo exato de cada verso de "Amigos do Polo"~~ Feito: `musicas/01-amigos-do-polo/versos.json` (Whisper). A edição v5 reposicionou os bichos (aguardando aprovação).
+3. ~~Pegar o tempo exato de cada verso de "Amigos do Polo"~~ Feito: `musicas/01-amigos-do-polo/versos.json` (Whisper). A edição **v8 foi aprovada** (bichos no verso certo + legenda com bolinha).
 4. ~~Colocar a letra na tela.~~ Feito: legenda com bolinha pulando por sílaba (`ferramentas/bolinha.py`, `"bolinha": true`).
 5. Melhorar a resolução (o Flow entrega em 640×360). Ver se o Flow tem upscale ou download em 1080p.
 6. Criar a próxima música no mesmo estilo e voz (próximos destinos de viagem: fundo do mar, fazenda, floresta, dinossauros…).
