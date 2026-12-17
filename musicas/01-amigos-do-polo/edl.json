@@ -1,6 +1,6 @@
 {
  "musica": "../../midia/Amigos_do_Polo.m4a",
- "saida": "../../renders/amigos_do_polo_v5.mp4",
+ "saida": "../../renders/amigos_do_polo_v6.mp4",
  "largura": 1280,
  "altura": 720,
  "fps": 24,
@@ -8,39 +8,11 @@
  "fade_final": 1.0,
  "planos": [
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
-   "cena": "cena01",
+   "clip": "../../midia/cenas/abertura_A_cartola.mp4",
+   "cena": "abertura_A_cartola",
    "inicio": 0.0,
    "fim": 5.2,
-   "entrada": 0.0,
-   "velocidade": 0.869,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "transicao": "dissolve",
-   "dur_transicao": 0.3
-  },
-  {
-   "clip": "../../midia/polo_montagem_v4.mp4",
-   "cena": "gorro",
-   "inicio": 5.2,
-   "fim": 14.42,
-   "entrada": 5.276,
-   "velocidade": 0.84,
-   "zoom": [
-    1.04,
-    1.0
-   ],
-   "transicao": "dissolve",
-   "dur_transicao": 0.3
-  },
-  {
-   "clip": "../../midia/polo_montagem_v4.mp4",
-   "cena": "brr",
-   "inicio": 14.42,
-   "fim": 17.92,
-   "entrada": 13.8,
+   "entrada": 0.05,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -50,11 +22,39 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/gorro_v2.mp4",
+   "cena": "gorro_v2",
+   "inicio": 5.2,
+   "fim": 12.9,
+   "entrada": 0.198,
+   "velocidade": 0.989,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/brr.mp4",
+   "cena": "brr",
+   "inicio": 12.9,
+   "fim": 17.92,
+   "entrada": 0.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/N5_danca.mp4",
    "cena": "N5_danca",
    "inicio": 17.92,
    "fim": 22.32,
-   "entrada": 48.0,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -64,12 +64,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/N2_pinguins.mp4",
    "cena": "N2_pinguins",
    "inicio": 22.32,
-   "fim": 31.12,
-   "entrada": 150.484,
-   "velocidade": 0.89,
+   "fim": 27.5,
+   "entrada": 0.2,
+   "velocidade": 1.0,
    "zoom": [
     1.0,
     1.04
@@ -80,10 +80,10 @@
   {
    "clip": "../../midia/polo_montagem_v4.mp4",
    "cena": "cena05_pinguim",
-   "inicio": 31.12,
+   "inicio": 27.5,
    "fim": 36.08,
-   "entrada": 25.14,
-   "velocidade": 1.0,
+   "entrada": 22.385,
+   "velocidade": 0.901,
    "zoom": [
     1.04,
     1.0
@@ -92,11 +92,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a04_patinacao.mp4",
    "cena": "a04_patinacao",
    "inicio": 36.08,
    "fim": 39.66,
-   "entrada": 90.7,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -120,11 +120,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a05_treno_foca.mp4",
    "cena": "a05_treno_foca",
    "inicio": 48.16,
    "fim": 53.6,
-   "entrada": 99.3,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -134,11 +134,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a11_bolinha_neve.mp4",
    "cena": "a11_bolinha_neve",
    "inicio": 53.6,
    "fim": 58.02,
-   "entrada": 145.28,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -148,11 +148,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a10_trenzinho.mp4",
    "cena": "a10_trenzinho",
    "inicio": 58.02,
    "fim": 62.16,
-   "entrada": 133.4,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -162,11 +162,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a01_treno_pinguins.mp4",
    "cena": "a01_treno_pinguins",
    "inicio": 62.16,
    "fim": 66.72,
-   "entrada": 39.5,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -176,11 +176,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/brr.mp4",
    "cena": "brr",
    "inicio": 66.72,
    "fim": 70.3,
-   "entrada": 18.02,
+   "entrada": 4.23,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -190,11 +190,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/N5_danca.mp4",
    "cena": "N5_danca",
    "inicio": 70.3,
    "fim": 74.56,
-   "entrada": 51.44,
+   "entrada": 3.55,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -204,11 +204,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
-   "cena": "N4_cauda_baleia",
+   "clip": "../../midia/cenas/N4_baleia.mp4",
+   "cena": "N4_baleia",
    "inicio": 74.56,
    "fim": 79.82,
-   "entrada": 73.6,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -218,11 +218,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a02_baleia.mp4",
    "cena": "a02_baleia",
    "inicio": 79.82,
    "fim": 84.1,
-   "entrada": 56.5,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -232,12 +232,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a03_albatroz.mp4",
    "cena": "a03_albatroz",
    "inicio": 84.1,
    "fim": 92.46,
-   "entrada": 65.089,
-   "velocidade": 0.924,
+   "entrada": 0.187,
+   "velocidade": 0.913,
    "zoom": [
     1.0,
     1.04
@@ -246,12 +246,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a07_barco.mp4",
    "cena": "a07_barco",
    "inicio": 92.46,
    "fim": 100.8,
-   "entrada": 116.389,
-   "velocidade": 0.926,
+   "entrada": 0.187,
+   "velocidade": 0.916,
    "zoom": [
     1.04,
     1.0
@@ -260,12 +260,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a06_balao.mp4",
    "cena": "a06_balao",
    "inicio": 100.8,
-   "fim": 109.82,
-   "entrada": 107.78,
-   "velocidade": 0.869,
+   "fim": 106.5,
+   "entrada": 0.2,
+   "velocidade": 1.0,
    "zoom": [
     1.0,
     1.04
@@ -274,25 +274,53 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/N3_flocos.mp4",
+   "cena": "N3_flocos",
+   "inicio": 106.5,
+   "fim": 109.82,
+   "entrada": 0.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/a09_surfe.mp4",
    "cena": "a09_surfe",
    "inicio": 109.82,
    "fim": 114.26,
-   "entrada": 82.2,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
-    1.04,
-    1.0
+    1.0,
+    1.04
    ],
    "transicao": "dissolve",
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a04_patinacao.mp4",
    "cena": "a04_patinacao",
    "inicio": 114.26,
    "fim": 118.4,
-   "entrada": 94.36,
+   "entrada": 3.67,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/N3_flocos.mp4",
+   "cena": "N3_flocos",
+   "inicio": 118.4,
+   "fim": 121.3,
+   "entrada": 4.91,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -302,12 +330,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a08_boneco_neve.mp4",
    "cena": "a08_boneco_neve",
-   "inicio": 118.4,
+   "inicio": 121.3,
    "fim": 127.56,
-   "entrada": 124.877,
-   "velocidade": 0.846,
+   "entrada": 1.55,
+   "velocidade": 1.0,
    "zoom": [
     1.04,
     1.0
@@ -316,11 +344,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a10_trenzinho.mp4",
    "cena": "a10_trenzinho",
    "inicio": 127.56,
    "fim": 131.86,
-   "entrada": 136.9,
+   "entrada": 2.51,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -330,11 +358,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a01_treno_pinguins.mp4",
    "cena": "a01_treno_pinguins",
    "inicio": 131.86,
    "fim": 136.46,
-   "entrada": 42.6,
+   "entrada": 3.21,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -344,11 +372,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/brr.mp4",
    "cena": "brr",
    "inicio": 136.46,
    "fim": 140.0,
-   "entrada": 13.8,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -358,11 +386,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/N5_danca.mp4",
    "cena": "N5_danca",
    "inicio": 140.0,
    "fim": 144.3,
-   "entrada": 48.0,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -372,11 +400,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a02_baleia.mp4",
    "cena": "a02_baleia",
    "inicio": 144.3,
    "fim": 149.18,
-   "entrada": 59.42,
+   "entrada": 2.93,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -386,11 +414,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/a09_surfe.mp4",
    "cena": "a09_surfe",
    "inicio": 149.18,
    "fim": 153.92,
-   "entrada": 85.16,
+   "entrada": 2.07,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -400,11 +428,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
+   "clip": "../../midia/cenas/brr.mp4",
    "cena": "brr",
    "inicio": 153.92,
    "fim": 157.58,
-   "entrada": 17.94,
+   "entrada": 4.15,
    "velocidade": 1.0,
    "zoom": [
     1.0,
@@ -414,12 +442,12 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
-   "cena": "a12_aurora",
+   "clip": "../../midia/cenas/N2_pinguins.mp4",
+   "cena": "N2_pinguins",
    "inicio": 157.58,
-   "fim": 166.36,
-   "entrada": 159.082,
-   "velocidade": 0.881,
+   "fim": 160.6,
+   "entrada": 3.79,
+   "velocidade": 1.0,
    "zoom": [
     1.04,
     1.0
@@ -428,15 +456,30 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/polo_montagem_v4.mp4",
-   "cena": "encerramento",
-   "inicio": 166.36,
-   "fim": 171.63,
-   "entrada": 167.573,
-   "velocidade": 0.82,
+   "clip": "../../midia/cenas/a12_aurora.mp4",
+   "cena": "a12_aurora",
+   "inicio": 160.6,
+   "fim": 167.4,
+   "entrada": 0.196,
+   "velocidade": 0.973,
    "zoom": [
     1.0,
     1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/encerramento.mp4",
+   "cena": "encerramento",
+   "recorte": "590:332:25:14",
+   "inicio": 167.4,
+   "fim": 171.63,
+   "entrada": 3.73,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
    ],
    "transicao": "dissolve",
    "dur_transicao": 0.3

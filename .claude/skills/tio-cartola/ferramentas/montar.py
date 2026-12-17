@@ -119,7 +119,8 @@ def main():
         zexpr = f"({z0}+({z1}-{z0})*t/{dur:.4f})"
         cx = f"(iw-{W})/2+({dx0}+({dx1}-{dx0})*t/{dur:.4f})*{s}"
         cy = f"(ih-{H})/2+({dy0}+({dy1}-{dy0})*t/{dur:.4f})*{s}"
-        vf = (f"trim=start={entrada:.4f},setpts=(PTS-STARTPTS)/{vel},fps={FPS},"
+        rec = f"crop={p['recorte']}," if p.get("recorte") else ""   # ex.: "590:332:25:14" tira faixas escuras
+        vf = (f"{rec}trim=start={entrada:.4f},setpts=(PTS-STARTPTS)/{vel},fps={FPS},"
               f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
               f"scale=w='trunc({W}*{zexpr}/2)*2':h='trunc({H}*{zexpr}/2)*2':eval=frame:flags=lanczos,"
               f"crop={W}:{H}:x='max(0,min(iw-{W},{cx}))':y='max(0,min(ih-{H},{cy}))',"
