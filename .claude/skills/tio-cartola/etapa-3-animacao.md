@@ -31,7 +31,7 @@ O que deixa a edição fluida **se planeja aqui**: cada clipe já nasce sabendo 
 [Cena NN · verso: "<texto>" · duração: X s · batidas em: 0.5, 1.2, 1.9 s]
 Reference images: <fichas usadas>.
 Start: <pose/posição/câmera inicial, igual ao fim da cena anterior>.
-Action: <ação principal, no segundo Y>, <ação secundária: dança no ritmo de 88 BPM>.
+Action: <ação principal, no segundo Y>, <ação secundária: dança no ritmo de 112 BPM>.
 Camera: <movimento, velocidade>.
 End: <pose/posição/câmera final, que prepara a próxima cena>.
 Style: children's 2D cartoon, thick outlines, bold flat colors, smooth 24fps animation, squash and stretch, expressive faces, same design as reference sheets.

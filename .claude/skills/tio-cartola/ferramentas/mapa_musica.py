@@ -13,7 +13,7 @@ import librosa
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("musica")
-    ap.add_argument("--bpm-esperado", type=float, default=88.0,
+    ap.add_argument("--bpm-esperado", type=float, default=112.0,
                     help="ajuda a escolher entre o andamento e o dobro/metade")
     ap.add_argument("--compasso", type=int, default=4, help="batidas por compasso")
     ap.add_argument("--saida", default=None)
