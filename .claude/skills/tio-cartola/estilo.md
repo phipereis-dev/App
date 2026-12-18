@@ -28,6 +28,7 @@ Duas fontes, nesta ordem de prioridade:
   - **uma virada por música:** a ponte cria suspense e uma pausa antes da revelação;
   - **refrão B e refrão C** no final: o mesmo verso com o "enfeite" trocado ("é pequeno, é pequeno" e depois "yeah, yeah").
 - **Molde de estrofe (tirado de "Viajar pelo Safári", ver `analise/letra-viajar-pelo-safari.md`):** linha 1 apresenta o bicho (pergunta, "Olha o…", "Dona…"); linha 2 curta com o traço famoso; linha 3 longa e corrida, que prepara; linha 4 remate engraçado rimando com a 2 (ABCB, rima de vogal serve). Uma graça diferente por bicho: dúvida, ironia, causa inventada, pedido mágico.
+- **Molde passeio (de "Fundo do Mar", ver `analise/letra-fundo-do-mar.md`):** verso-âncora que abre cada bloco; uma família de rima dona da música (ex.: -ão); série "-inho / normal / -ão"; cor dobrada ("azul azulado"); bicho fazendo arte; desafio ou pergunta para a criança no fim do bloco.
 - **Cada verso precisa poder ser desenhado no Flow.** Se não dá para mostrar, reescreva. Lembre das regras do personagem (ele não canta, não tira a cartola).
 
 ## Formato do clipe (decisão do usuário)
