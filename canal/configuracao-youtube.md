@@ -128,3 +128,59 @@ música infantil, músicas infantis, Tio Cartola, Amigos do Polo, Polo Sul, ping
 **Capa:** `renders/canal/capa_amigos_do_polo.jpg`
 **Público:** "Sim, é conteúdo para crianças".
 **Legendas:** suba a letra (Legendas > Adicionar > "Transcrever e sincronizar automaticamente": cole a letra e o YouTube sincroniza).
+
+## Vídeo: Polo Gelado (urso e pinguim)
+
+**Título:** `Tio Cartola - Polo Gelado [ clipe infantil ]`
+**Arquivo:** `renders/polo_gelado_v3_celular.mp4` (2:09, com a vinheta curta). **Capa:** `renders/canal/capa_polo_gelado.jpg`. **Playlists:** Especial de Inverno ❄️ e Músicas de Bichinhos.
+Os capítulos já somam os 4,9 s da vinheta.
+
+**Descrição:**
+```
+Lá em cima, no norte, mora o urso polar… e lá embaixo, no sul, o pinguim! 🐻‍❄️🐧
+Hoje o Tio Cartola gira o globo e mostra que o urso e o pinguim moram em lados opostos do mundo. Cante junto com a letra na tela!
+
+🎵 Capítulos
+0:00 Urso no norte, pinguim no sul!
+0:30 O urso polar
+0:48 Cada um no seu polo
+1:06 O pinguim
+1:23 E se eles se esbarrassem?
+1:40 Refrão final
+
+📝 Letra
+Lá em cima, no norte, mora o urso polar
+Lá embaixo, no sul, o pinguim vai nadar
+Um de cada lado do mundo gelado
+Cada um no seu polo, bem separado!
+
+Quem tem pelo branquinho e a pele pretinha?
+É o urso polar, nadando na água geladinha!
+E quem pula no gelo, tum, tum, sem cair?
+É o urso polar, que não para de sorrir!
+
+Quem tem asa, mas não voa no céu azul?
+É o pinguim, que mora lá no Polo Sul!
+E quem escorrega de barriga, zum, no chão gelado?
+É o pinguim de fraque, todo arrumado!
+
+O urso no norte, o pinguim no sul
+Nunca se encontram, nem no mar azul
+E se um dia eles se esbarrassem?
+Ai, meu Deus do céu… cada um pro seu lugar!
+
+Tchau, tchau!
+
+🐻‍❄️ Você sabia? O urso polar tem a pele preta debaixo do pelo branquinho!
+
+🎩 Tio Cartola: músicas infantis para viajar e aprender.
+👨‍👩‍👧 Pais e responsáveis: inscrevam-se no canal para as próximas viagens!
+
+#musicainfantil #TioCartola #ursopolar #pinguim
+```
+
+**Tags:**
+```
+música infantil, músicas infantis, Tio Cartola, Polo Gelado, urso polar, pinguim, Polo Norte, Polo Sul, música de animais, clipe infantil, desenho infantil, canção infantil, música para crianças, música para bebês, animais do gelo, música de inverno
+```
+**Público:** "Sim, é conteúdo para crianças".
