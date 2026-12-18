@@ -115,3 +115,36 @@ Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal 
 ```
 
 **Total:** 3 fichas e 13 cenas novas. As cenas do pinguim de "Amigos do Polo" (cena05, N2) podem servir de reserva.
+
+## Encaixe na música (clipes de 8 s do Flow)
+
+Regras:
+- Cada prompt tem uma ação só, que cabe em 8 s.
+- Trecho menor que 8 s: corto o clipe.
+- Trecho maior: deixo a cena até ~15% mais lenta, imperceptível em desenho.
+- Os refrões repetem cenas, mas nunca em sequência.
+
+| Tempo | Letra | Cena |
+|---|---|---|
+| 0,0–6,2 | intro | C01 (o Tio aponta para o globo) |
+| 6,2–11,9 | no norte, o urso polar | **C01b (nova):** close do urso no topo do globo |
+| 11,9–17,6 | no sul, o pinguim | C02 |
+| 17,6–26,0 | um de cada lado | C03 |
+| 26,0–34,6 | pelo branquinho / nadando | C04 |
+| 34,6–43,2 | pula no gelo | C05 |
+| 43,2–47,3 | no norte, o urso | C06 (Tio e urso) |
+| 47,3–52,5 | no sul, o pinguim | C07 (Tio e pinguins) |
+| 52,5–61,1 | um de cada lado | C13 |
+| 61,1–69,4 | asa mas não voa | C08 |
+| 69,4–78,8 | escorrega de barriga, uhul | C09 |
+| 78,8–87,8 | urso no norte, pinguim no sul | C10 |
+| 87,8–95,5 | se esbarrassem | C11 |
+| 95,5–100,2 | no norte, o urso | C12 (Tio e globo) |
+| 100,2–104,9 | no sul, o pinguim | C02, a parte final (o mergulho) |
+| 104,9–113,0 | um de cada lado | C03 |
+| 113,0–123,8 | tchau, tchau | C14, e o último quadro some devagar |
+
+**C01b. "Lá em cima, no norte, mora o urso polar".** Fichas: Globo + Urso polar.
+```
+Close-up of the snowy white top of a big cute cartoon Earth globe. A cute little polar bear cub stands on the snow at the very top, waves hello with both paws, hops happily and points at itself proudly. Golden sparkles twinkle around. No humans, animals only. Smooth, lively, fluid full-body animation, constant motion, not static. Cute children's cartoon, characters with thin soft dark brown outlines and gentle cel shading, rounded friendly shapes, over a soft watercolor-painted background with smooth dreamy gradients and light paper texture, warm vibrant palette of golden yellow, orange, magenta pink, lilac and turquoise, soft glowing light, preschool music video style
+```
