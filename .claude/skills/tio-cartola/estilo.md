@@ -27,6 +27,7 @@ Duas fontes, nesta ordem de prioridade:
   - diminutivos e **palavras para gritar junto**;
   - **uma virada por música:** a ponte cria suspense e uma pausa antes da revelação;
   - **refrão B e refrão C** no final: o mesmo verso com o "enfeite" trocado ("é pequeno, é pequeno" e depois "yeah, yeah").
+- **Molde de estrofe (tirado de "Viajar pelo Safári", ver `analise/letra-viajar-pelo-safari.md`):** linha 1 apresenta o bicho (pergunta, "Olha o…", "Dona…"); linha 2 curta com o traço famoso; linha 3 longa e corrida, que prepara; linha 4 remate engraçado rimando com a 2 (ABCB, rima de vogal serve). Uma graça diferente por bicho: dúvida, ironia, causa inventada, pedido mágico.
 - **Cada verso precisa poder ser desenhado no Flow.** Se não dá para mostrar, reescreva. Lembre das regras do personagem (ele não canta, não tira a cartola).
 
 ## Formato do clipe (decisão do usuário)
