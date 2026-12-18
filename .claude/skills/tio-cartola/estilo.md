@@ -5,9 +5,9 @@ Duas fontes, nesta ordem de prioridade:
 2. **A fórmula das referências**: análise de Galinha Pintadinha "O Elefante" e Bita "Fazendinha" e "Safári", em `analise/analise-referencias.md`. Serve para melhorar a letra, o ritmo e a edição, sem copiar nada.
 
 ## Música
-- **Prompt de estilo aprovado, usado SEM MUDAR NADA** (mantém a mesma voz em todas as músicas):
+- **Prompt de estilo aprovado, usado SEM MUDAR NADA** (mantém a mesma voz em todas as músicas; o final "warm full mix…" foi acrescentado em dez/2026 a pedido do usuário, para o som grave e encorpado das referências):
   ```
-  Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 112 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese
+  Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 112 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese, warm full mix with a round bouncy bass line and a deep soft kick drum, rich warm low-mids, cozy full sound, lead vocal clear and centered, polished kids TV production
   ```
 - **Padrão do canal: 112 BPM.** 1 compasso = 2,14 s. **1 verso ≈ 2 compassos ≈ 4,3 s**. 4 versos = 8 compassos = 17,1 s.
   - A média das referências é 88 BPM. É só informação: se o usuário quiser uma música mais calma (como "Gotinha de Chuva", com 85 BPM), use um BPM menor só naquela música.

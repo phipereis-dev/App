@@ -87,10 +87,10 @@ Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid
 
 ## Estilo musical padrão do canal (aprovado pelo usuário)
 
-O usuário quer **a mesma voz em todas as músicas**: a de "Amigos do Polo". O prompt de estilo deve ser usado **sem mudar nada**:
+O usuário quer **a mesma voz em todas as músicas**: a de "Amigos do Polo". O prompt de estilo deve ser usado **sem mudar nada**. Atualizado em dez/2026 a pedido do usuário: a parte da voz ficou igual, e o final ganhou o som grave e encorpado medido nas referências (ver `analise/mixagem-referencias.md`):
 
 ```
-Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 112 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese
+Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 112 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese, warm full mix with a round bouncy bass line and a deep soft kick drum, rich warm low-mids, cozy full sound, lead vocal clear and centered, polished kids TV production
 ```
 
 - O usuário gerou a música a 110 BPM, mas prefere 112. A análise da faixa deu **112,35 BPM**.
