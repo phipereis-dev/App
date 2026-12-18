@@ -47,17 +47,54 @@ def pilula(texto, tam, cor, inclina=0):
     return im.rotate(inclina, resample=Image.BICUBIC, expand=True) if inclina else im
 
 
+def palavra(texto, tam, cor_fora):
+    """Texto branco com contorno escuro e um contorno colorido por fora."""
+    f = fonte(tam)
+    s1, s2 = max(6, tam // 9), max(14, tam // 4)
+    x0, y0, x1, y1 = f.getbbox(texto, stroke_width=s2)
+    im = Image.new("RGBA", (x1 - x0 + 4, y1 - y0 + 4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.text((2 - x0, 2 - y0), texto, font=f, fill=cor_fora, stroke_width=s2, stroke_fill=cor_fora)
+    d.text((2 - x0, 2 - y0), texto, font=f, fill=BRANCO, stroke_width=s1, stroke_fill=PRETO)
+    return im
+
+
+def adesivo(im, borda):
+    """Contorno escuro + borda branca de adesivo recortado + sombra."""
+    a = im.split()[3]
+    pad = borda * 3
+    W, H = im.width + 2 * pad, im.height + 2 * pad
+    base = Image.new("L", (W, H), 0)
+    base.paste(a, (pad, pad))
+    escuro = base.filter(ImageFilter.MaxFilter(2 * (borda // 3) + 1))
+    branco = escuro.filter(ImageFilter.MaxFilter(2 * borda + 1)).filter(ImageFilter.GaussianBlur(2))
+    out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 110))
+    out.paste(sombra, (0, borda // 2), branco)
+    out.paste(Image.new("RGBA", (W, H), BRANCO + (255,)), (0, 0), branco)
+    out.paste(Image.new("RGBA", (W, H), PRETO + (255,)), (0, 0), escuro)
+    out.alpha_composite(im, (pad, pad))
+    return out.crop(out.getbbox())
+
+
 def logo(altura):
-    """Logo "Tio Cartola": selo roxo 'Tio' sobreposto ao selo petróleo 'Cartola'."""
-    base = 200
-    tio = pilula("Tio", int(base * 0.8), ROXO, inclina=6)
-    cart = pilula("Cartola", base, PETROLEO, inclina=-3)
-    W = max(cart.width, int(cart.width * 0.08) + tio.width) + 10
-    H = int(tio.height * 0.62) + cart.height
+    """Logo "Tio Cartola": a cartola inclinada ao lado de "Tio", com "Cartola" embaixo, em adesivo."""
+    chapeu = Image.open(os.path.join(ENT, "cartola_recortada.png")).convert("RGBA")
+    tio = palavra("Tio", 190, ROXO)
+    cart = palavra("Cartola", 250, PETROLEO)
+    ch = chapeu.resize((int(chapeu.width * 300 / chapeu.height), 300), Image.LANCZOS)
+    ch = ch.rotate(12, resample=Image.BICUBIC, expand=True)
+    gap = 10
+    linha1_w = ch.width + gap + tio.width
+    W = max(cart.width, linha1_w)
+    y_tio = ch.height - tio.height - 20
+    H = max(ch.height, y_tio + tio.height) + cart.height - 60
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    im.alpha_composite(cart, (W - cart.width, H - cart.height))
-    im.alpha_composite(tio, (int(cart.width * 0.04), 0))
-    im = im.crop(im.getbbox())
+    x1 = (W - linha1_w) // 2
+    im.alpha_composite(cart, ((W - cart.width) // 2, H - cart.height))
+    im.alpha_composite(tio, (x1 + ch.width + gap, y_tio))
+    im.alpha_composite(ch, (x1, 0))
+    im = adesivo(im.crop(im.getbbox()), 22)
     return im.resize((int(im.width * altura / im.height), altura), Image.LANCZOS)
 
 
@@ -77,6 +114,12 @@ def main():
 
     lg = logo(400)
     lg.save(os.path.join(SAI, "logo_tio_cartola.png"))
+    # Marca d'água do YouTube: quadrada, PNG transparente, até 1 MB.
+    mq = Image.new("RGBA", (300, 300), (0, 0, 0, 0))
+    lm = logo(400)
+    lm = lm.resize((300, int(lm.height * 300 / lm.width)), Image.LANCZOS)
+    mq.alpha_composite(lm, (0, (300 - lm.height) // 2))
+    mq.save(os.path.join(SAI, "marca_dagua_300.png"))
 
     # Perfil: 800x800 (o YouTube corta em círculo; a arte já é circular).
     p = Image.open(os.path.join(ENT, "perfil_cartola.jpg")).convert("RGB")

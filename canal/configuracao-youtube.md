@@ -9,7 +9,7 @@
 | Pronomes | **Deixe vazio.** O campo é para pessoas; num canal de marca não faz sentido e nem aparece para crianças |
 | Foto | `renders/canal/perfil_800.png` |
 | Banner | `renders/canal/banner_2560x1440.jpg` |
-| Marca d'água (Branding) | `perfil_800.png`, "fim do vídeo" ou "o vídeo todo" |
+| Marca d'água (Branding) | `renders/canal/marca_dagua_300.png` (cartola + nome), "fim do vídeo" ou "o vídeo todo" |
 
 ### Descrição do canal (até 1000 caracteres)
 
