@@ -282,7 +282,7 @@ Wide background illustration, no characters. A cheerful Antarctic landscape: smo
 
 ## Pendências
 
-1. ~~Decidir o nome do canal~~ Decidido: **Tio Cartola**. Falta gerar a vinheta nova no Flow Music ("Basta você imaginar… no Tio Cartola!").
+1. ~~Decidir o nome do canal~~ Decidido: **Tio Cartola**. Jingle novo recebido (`midia/audio/jingle_tio_cartola.mp3`, 16,5 s, 112 BPM, "…no Tio Cartola" em 13,5 s). Vinhetas montadas por `canal/vinheta.py`: completa (16,4 s, para episódios) e curta (5 s, para clipes).
 2. Gerar a Cena B da abertura e montar a abertura com o letreiro.
 3. ~~Pegar o tempo exato de cada verso de "Amigos do Polo"~~ Feito: `musicas/01-amigos-do-polo/versos.json` (Whisper). A edição **v8 foi aprovada** (bichos no verso certo + legenda com bolinha).
 4. ~~Colocar a letra na tela.~~ Feito: legenda com bolinha pulando por sílaba (`ferramentas/bolinha.py`, `"bolinha": true`).
