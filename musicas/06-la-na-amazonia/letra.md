@@ -85,17 +85,30 @@ Tchau, floresta! Zzz…
 Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 112 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese, warm full mix with a round bouncy bass line and a deep soft kick drum, rich warm low-mids, cozy full sound, lead vocal clear and centered, polished kids TV production
 ```
 
-## Mapa de cenas (rascunho)
+## Mapa de cenas (rascunho, com variedade de cenário)
 
-| Trecho | O que aparece |
-|---|---|
-| Intro | Floresta de manhã, a câmera entra pelas folhas |
-| Refrão | Cena-âncora: o Tio no barquinho descendo o rio, tocando o violãozinho |
-| arara | Arara voando, deixando um rastro de cores |
-| tucano | Close do tucano; o bico entra na tela antes do corpo |
-| boto | Boto cor-de-rosa pulando no rio, fazendo bolhas |
-| onça | Onça sentada; números aparecem nas pintas e se embaralham |
-| ponte | Todos os bichos na margem, olhando pra cima de uma árvore |
-| "É a preguiça!" | A preguiça desce devagar, acena… e dorme pendurada |
-| refrão final | Festa na margem; no fim, todos fazem "psiu" pra preguiça |
-| Outro | A preguiça roncando, com "zzz" saindo |
+Os tipos estão em `analise/cenarios-referencias.md`. Nunca dois do mesmo tipo seguidos.
+
+| Trecho | Tipo | O que aparece |
+|---|---|---|
+| Intro | ponto de vista | olhando por um binóculo: folhas se abrem e aparece o rio |
+| Refrão 1 | cenário (âncora) | o Tio no barquinho descendo o rio, tocando o violãozinho |
+| …bate palma, vem | raios coloridos | o Tio dançando e batendo palma em raios amarelo e rosa |
+| "Dona arara voa" | cenário | a arara voando por cima do rio |
+| "vermelho, azul, amarelo" | textura | a arara posando em fundo de penas coloridas |
+| "lápis de cor" | piada | a arara pintando as próprias penas com lápis gigantes |
+| "Seu tucano, que bicão" | close | o bico enorme entrando na tela |
+| "o bico chega primeiro" | piada | o bico aparece numa porta, e o tucano só chega depois |
+| Refrão 2 | cenário (âncora) | o barquinho visto de cima, numa curva do rio |
+| "Quem pula no rio, tchibum" | cenário | o boto saltando do rio |
+| "glub, glub" | textura | o boto em fundo de ondinhas e bolhas |
+| "Dona onça pintada" | textura | a onça dançando em fundo de pele de onça |
+| "vamos contar…" | close | close das pintas com números aparecendo |
+| "perdi a continha" | piada | a onça zonza, com os números girando |
+| Refrão 3 | raios coloridos | a banda de bichos dançando nos raios |
+| Ponte "tem alguém que demora" | silhueta | as silhuetas dos bichos olhando pra cima, em fundo de 2 cores |
+| "É a PREGUIÇA!" | close | o rosto sonolento da preguiça entrando devagar |
+| "dormiu na hora" | cenário (pôr do sol) | a preguiça dorme pendurada no galho, no céu laranja |
+| Refrão final | cenário à noite | a festa na margem, com vaga-lumes |
+| "psiu… a preguiça ronca" | close | todos fazendo psiu |
+| Outro | cartão | a preguiça roncando, com "zzz" e o logo |

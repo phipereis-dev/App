@@ -85,3 +85,21 @@ Smooth, lively, fluid full-body animation, constant motion, not static. <"No hum
 <Fim padrão do Tio Cartola, se ele aparece>
 Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines, preschool music video style
 ```
+
+## Variedade de cenário (pedido do usuário, ver `analise/cenarios-referencias.md`)
+Misture **tipos de plano** e nunca use o mesmo tipo duas vezes seguidas:
+1. **Cenário completo** (o lugar da viagem).
+2. **Fundo de raios coloridos** com o bicho ou o Tio dançando. Trecho de prompt: `on a plain bright background with big soft radiating sunburst rays in golden yellow and magenta pink`.
+3. **Fundo de textura que combina com o bicho:** pele de onça atrás da onça, penas coloridas atrás da arara, ondas atrás do boto. Trecho: `on a flat background filled with a soft colorful <pattern> pattern texture`.
+4. **Close gigante do rosto** na palavra forte do verso.
+5. **Cartão de nome:** o bicho e o nome dele em letras grandes. O texto entra na montagem, não no Flow.
+6. **Silhueta** em fundo de 2 cores, para transição ou suspense.
+7. **Piada desenhada:** o 4º verso mostrado ao pé da letra.
+8. **Ponto de vista ou objeto:** o mapa, o binóculo, de dentro do barco.
+
+Também conta:
+- variar a hora do dia (manhã, pôr do sol, noite);
+- dar vida a objetos (sol com rosto, flor dançando);
+- o refrão sempre na mesma cena-âncora, com enquadramento diferente a cada volta.
+
+Mais ou menos metade cenário completo e metade dos outros tipos.
