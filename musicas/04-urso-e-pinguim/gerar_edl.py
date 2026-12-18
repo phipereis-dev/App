@@ -37,7 +37,7 @@ _CEN = "../../midia/cenas/"
 CENAS = ["pg01_tio_aponta_globo", "pg02_globo_urso_pinguim", "pg03_pinguim_mergulha", "pg04_urso_nada",
          "pg05_urso_pula", "pg06_tio_urso", "pg07_tio_pinguins", "pg08_pinguim_asas", "pg09_pinguim_escorrega",
          "pg10_tela_dividida", "pg11_esbarrao", "pg12_tio_violao_globo",
-         "pg13_urso_topo_globo", "pg14_globo_coracoes"]
+         "pg13_urso_topo_globo", "pg14_globo_coracoes", "pg15_tchau"]
 FONTES = {n: (_CEN + n + ".mp4", 0.05, 8.04 - 0.08) for n in CENAS}
 
 # (início, fim, cena, parte)  parte: F=inteira, A=começo, B=fim. A cena mostra o que o verso canta.
@@ -58,7 +58,8 @@ PLANOS = [
     (95.48, 99.74, "pg06_tio_urso", "B"),
     (99.74, 104.86, "pg07_tio_pinguins", "B"),
     (104.86, 113.0, "pg14_globo_coracoes", "F"),   # C13
-    (113.0, FIM_MUSICA, "pg12_tio_violao_globo", "F"),  # tchau (trocar pela C14 quando chegar)
+    (113.0, 117.8, "pg12_tio_violao_globo", "A"),   # instrumental
+    (117.8, FIM_MUSICA, "pg15_tchau", "F"),          # C14: tchau, tchau
 ]
 TRANS = 0.3
 
@@ -102,7 +103,7 @@ def main():
                        "zoom": [1.0, 1.04] if k % 2 == 0 else [1.04, 1.0],
                        "transicao": "dissolve", "dur_transicao": TRANS})
         assert k == 0 or PLANOS[k - 1][2] != cena, f"cena repetida em sequência: {cena}"
-    edl = {"musica": "../../midia/audio/Polo_Gelado.mp3", "saida": "../../renders/polo_gelado_v2.mp4",
+    edl = {"musica": "../../midia/audio/Polo_Gelado.mp3", "saida": "../../renders/polo_gelado_v3.mp4",
            "largura": 1280, "altura": 720, "fps": 24, "fonte": "Fredoka", "fade_final": 1.5, "bolinha": True,
            "planos": planos, "legendas": legendas,
            "onomatopeias": [

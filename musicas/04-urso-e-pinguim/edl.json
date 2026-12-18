@@ -1,6 +1,6 @@
 {
  "musica": "../../midia/audio/Polo_Gelado.mp3",
- "saida": "../../renders/polo_gelado_v2.mp4",
+ "saida": "../../renders/polo_gelado_v3.mp4",
  "largura": 1280,
  "altura": 720,
  "fps": 24,
@@ -236,12 +236,26 @@
    "clip": "../../midia/cenas/pg12_tio_violao_globo.mp4",
    "cena": "pg12_tio_violao_globo",
    "inicio": 113.0,
-   "fim": 123.8,
-   "entrada": 0.173,
-   "velocidade": 0.82,
+   "fim": 117.8,
+   "entrada": 0.2,
+   "velocidade": 1.0,
    "zoom": [
     1.0,
     1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg15_tchau.mp4",
+   "cena": "pg15_tchau",
+   "inicio": 117.8,
+   "fim": 123.8,
+   "entrada": 0.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
    ],
    "transicao": "dissolve",
    "dur_transicao": 0.3
