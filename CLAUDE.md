@@ -283,6 +283,12 @@ Short 8-second kids TV show intro jingle, cheerful and magical, ukulele, glocken
 Character sheet, plain white background. Top row: front view, side view and back view of Tio Cartola, a very tall and thin whimsical man, wearing his tall teal patchwork top hat with a golden band of little stars and a colorful feather, big curly dark brown hair puffing out on the sides and back under the hat. Purple patchwork tailcoat, mustard yellow vest, teal polka-dot bow tie, red and white striped scarf, olive pants, rainbow striped socks, brown boots, small wooden acoustic guitar. Bottom row: one head view WITHOUT the hat showing his full head of big fluffy curly dark brown hair (not bald), plus 3 facial expressions all with the mouth CLOSED: gentle smile, winking with closed smile, happy with eyes closed and closed smile. Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines
 ```
 
+**Ficha do Tio Cartola no estilo aquarela** (dez/2026, para as músicas novas; usar a ficha antiga como Ingredient):
+
+```
+Character sheet, soft warm cream paper background. Top row: front view, side view and back view of Tio Cartola, a very tall and thin whimsical man, wearing his tall teal patchwork top hat (pink, yellow and purple patches) with a golden band of little stars and a colorful feather, big curly dark brown hair puffing out on the sides and back under the hat. Purple patchwork tailcoat, mustard yellow vest, teal polka-dot bow tie, red and white striped scarf, olive pants, rainbow striped socks, brown boots, small wooden acoustic guitar. Bottom row: one head view WITHOUT the hat showing his full head of big fluffy curly dark brown hair (not bald), plus 3 facial expressions all with the mouth CLOSED: gentle smile, winking with closed smile, happy with eyes closed and closed smile. Same character design as the reference image. Cute children's cartoon, thin soft dark brown outlines, gentle cel shading, rounded friendly shapes, warm vibrant colors, light watercolor texture
+```
+
 **Cenário do Polo Sul:**
 
 ```
