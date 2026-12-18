@@ -13,6 +13,7 @@ Duas fontes, nesta ordem de prioridade:
   - A média das referências é 88 BPM. É só informação: se o usuário quiser uma música mais calma (como "Gotinha de Chuva", com 85 BPM), use um BPM menor só naquela música.
 - Gerada no **Flow Music**, 2 ou 3 versões, e o usuário escolhe uma.
 - Duração de 2:15 a 3:00.
+- **Mixagem** (medida em 4 clipes do Bita, ver `analise/mixagem-referencias.md`): som grave e encorpado (graves + corpo = 70–80% da energia), estéreo estreito, dinâmica plana. Nossas faixas do Flow saem mais finas (voz/meio = 47%). Na montagem, master leve: +3 a 4 dB em 100 Hz, +2 dB em 250 Hz, limitador, cerca de −11 LUFS (só com aprovação do usuário).
 
 ## Letra
 - Marcar as seções com `[Intro]`, `[Refrão]`, `[Verso 1]`, `[Ponte]`, `[Refrão final 2x]`, `[Outro]`.
@@ -30,6 +31,7 @@ Duas fontes, nesta ordem de prioridade:
 - **Molde de estrofe (tirado de "Viajar pelo Safári", ver `analise/letra-viajar-pelo-safari.md`):** linha 1 apresenta o bicho (pergunta, "Olha o…", "Dona…"); linha 2 curta com o traço famoso; linha 3 longa e corrida, que prepara; linha 4 remate engraçado rimando com a 2 (ABCB, rima de vogal serve). Uma graça diferente por bicho: dúvida, ironia, causa inventada, pedido mágico.
 - **Molde passeio (de "Fundo do Mar", ver `analise/letra-fundo-do-mar.md`):** verso-âncora que abre cada bloco; uma família de rima dona da música (ex.: -ão); série "-inho / normal / -ão"; cor dobrada ("azul azulado"); bicho fazendo arte; desafio ou pergunta para a criança no fim do bloco.
 - **Molde rotina (de "Fazendinha", ver `analise/letra-fazendinha.md`):** um momento do dia; os bichos "já" fizeram cada passo, então a criança também faz; rima tripla com a piada na terceira (cama/pijama/lama); trocadilho (manhã/manha); onomatopeia virando verbo (cocoricou); convite final.
+- **Molde brincadeira (de "Eu Quero Ver Você Me Pegar", ver `analise/letra-eu-quero-ver-voce-me-pegar.md`):** a letra dá os comandos de um jogo; série de comparações ("rápido feito um gato / um jato"); trava-língua de 1 verso; ponte que manda descansar.
 - **Cada verso precisa poder ser desenhado no Flow.** Se não dá para mostrar, reescreva. Lembre das regras do personagem (ele não canta, não tira a cartola).
 
 ## Formato do clipe (decisão do usuário)
