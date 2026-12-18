@@ -62,7 +62,19 @@ Tio Cartola, the tall thin man with big curly dark brown hair, wearing his teal 
 His mouth stays closed with a gentle happy smile the whole time, he is not singing and not talking. No dialogue, no speech, no singing.
 ```
 
-## Estilo visual (definido: 2D simples, estilo pré-escolar)
+## Estilo visual
+
+> **ATUALIZADO (dez/2026): o usuário pediu a estética aquarela, com as cores de fundo e o traço do Mundo Bita.** Vale a partir de "Polo Gelado". "Amigos do Polo" fica como está, em 2D liso.
+> - Personagens com contorno fino marrom-escuro e sombra suave.
+> - Fundos pintados em aquarela, com degradês suaves e textura de papel.
+> - Paleta quente: amarelo-ouro, laranja, rosa-magenta, lilás e turquesa.
+> - Sufixo novo das cenas:
+>   ```
+>   Cute children's cartoon, characters with thin soft dark brown outlines and gentle cel shading, rounded friendly shapes, over a soft watercolor-painted background with smooth dreamy gradients and light paper texture, warm vibrant palette of golden yellow, orange, magenta pink, lilac and turquoise, soft glowing light, preschool music video style
+>   ```
+> - Nunca escrever "Mundo Bita" nem nome de marca no prompt: descrever o estilo.
+
+### Estilo antigo (2D simples, usado em "Amigos do Polo")
 
 Sufixo de estilo de todos os prompts:
 

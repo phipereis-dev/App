@@ -34,12 +34,18 @@ Duas fontes, nesta ordem de prioridade:
 - **Nos versos, a cena mostra o bicho de que a letra fala.** O usuário cobra isso.
 - No refrão: o Tio Cartola e os bichos dançando, numa cena que se repete a cada refrão (cena-âncora, como a banda do Bita).
 
-## Visual (aprovado)
-- Sufixo de estilo de todo prompt:
+## Visual (atualizado em dez/2026: aquarela, a pedido do usuário)
+- **Sufixo das cenas** (vale a partir de "Polo Gelado"):
   ```
-  Simple flat 2D vector cartoon for toddlers, bright saturated colors, clean solid shapes, minimal shading, smooth soft outlines, preschool music video style
+  Cute children's cartoon, characters with thin soft dark brown outlines and gentle cel shading, rounded friendly shapes, over a soft watercolor-painted background with smooth dreamy gradients and light paper texture, warm vibrant palette of golden yellow, orange, magenta pink, lilac and turquoise, soft glowing light, preschool music video style
   ```
-- **Não misturar com aquarela** (estilo abandonado).
+- **Fichas de personagem:** `Cute children's cartoon, thin soft dark brown outlines, gentle cel shading, rounded friendly shapes, warm vibrant colors`
+- **Fichas de cenário:** `Soft watercolor-painted illustration with smooth dreamy gradients and light paper texture, warm vibrant palette of golden yellow, orange, magenta pink, lilac and turquoise, soft glowing light, cute and friendly children's picture book style`
+- Inspiração (sem copiar e sem citar a marca no prompt): os fundos e o traço do Mundo Bita.
+  - Céu em degradê rosa, lilás e azul.
+  - Brilho radial quente e raios de sol.
+  - Contorno fino escuro nos personagens.
+- O estilo antigo, "Simple flat 2D vector cartoon…", fica só em "Amigos do Polo". Não misturar os dois no mesmo clipe.
 - 16:9. O Flow entrega em 640×360, e a montagem amplia para 1280×720 com lanczos.
 - **Personagem Tio Cartola:** homem alto e magro, cabelo cacheado castanho-escuro volumoso, **cartola azul-petróleo com remendos** (rosa, amarelo, roxo), faixa dourada com estrelinhas e pena colorida (é o logo do canal), fraque roxo com remendos, colete mostarda, gravata-borboleta azul-petróleo de bolinhas, cachecol listrado vermelho e branco, calça oliva, meias listradas, botas marrons e **violãozinho de madeira**. É bem diferente do Bita: sem terno preto e sem bigode ruivo.
 - Os bichos têm olhos ovais brilhantes e bochechas rosadas, com uma ficha "character sheet" para cada um.
