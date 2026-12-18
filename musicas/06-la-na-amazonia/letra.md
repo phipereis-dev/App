@@ -3,7 +3,7 @@
 Música 06. Molde viagem (de "Viajar pelo Safári"): refrão de 8 frases curtas e 4 bichos no molde de 4 linhas, cada um com uma graça diferente. Família de rima dona da música: **-ora** (afora, mora, agora, demora).
 Mecanismo: o Tio Cartola desce o rio de barquinho. Virada: falta alguém na festa, é a preguiça, que chega… e dorme.
 
-**BPM:** 112. Duração prevista: cerca de 2:25.
+**BPM:** 95 (pedido do usuário; o padrão do canal é 112). 1 compasso = 2,53 s, 1 verso ≈ 5,05 s. Duração prevista: cerca de 2:50.
 
 ## Letra
 
@@ -82,7 +82,7 @@ Tchau, floresta! Zzz…
 ## Prompt de estilo (o do canal, versão dez/2026)
 
 ```
-Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 112 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese, warm full mix with a round bouncy bass line and a deep soft kick drum, rich warm low-mids, cozy full sound, lead vocal clear and centered, polished kids TV production
+Upbeat Brazilian children's song, playful sing-along pop, ukulele, marimba, xylophone, light percussion, hand claps, fun male lead vocal with kids' choir on the chorus and call-and-response on the questions, around 95 BPM, major key, adventurous and joyful, very catchy, Brazilian Portuguese, warm full mix with a round bouncy bass line and a deep soft kick drum, rich warm low-mids, cozy full sound, lead vocal clear and centered, polished kids TV production
 ```
 
 ## Mapa de cenas (rascunho, com variedade de cenário)
