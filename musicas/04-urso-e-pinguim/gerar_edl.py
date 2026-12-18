@@ -36,13 +36,14 @@ VERSOS = [
 _CEN = "../../midia/cenas/"
 CENAS = ["pg01_tio_aponta_globo", "pg02_globo_urso_pinguim", "pg03_pinguim_mergulha", "pg04_urso_nada",
          "pg05_urso_pula", "pg06_tio_urso", "pg07_tio_pinguins", "pg08_pinguim_asas", "pg09_pinguim_escorrega",
-         "pg10_tela_dividida", "pg11_esbarrao", "pg12_tio_violao_globo"]
+         "pg10_tela_dividida", "pg11_esbarrao", "pg12_tio_violao_globo",
+         "pg13_urso_topo_globo", "pg14_globo_coracoes"]
 FONTES = {n: (_CEN + n + ".mp4", 0.05, 8.04 - 0.08) for n in CENAS}
 
 # (início, fim, cena, parte)  parte: F=inteira, A=começo, B=fim. A cena mostra o que o verso canta.
 PLANOS = [
-    (0.0, 6.24, "pg12_tio_violao_globo", "A"),     # intro
-    (6.24, 11.9, "pg01_tio_aponta_globo", "B"),    # norte: o Tio aponta, o urso surge no topo do globo
+    (0.0, 6.24, "pg01_tio_aponta_globo", "A"),     # intro
+    (6.24, 11.9, "pg13_urso_topo_globo", "F"),     # C01b: urso acena no topo do globo
     (11.9, 17.56, "pg03_pinguim_mergulha", "A"),   # sul: o pinguim mergulha
     (17.56, 25.98, "pg02_globo_urso_pinguim", "F"),  # um de cada lado do mundo
     (25.98, 34.62, "pg04_urso_nada", "F"),
@@ -56,7 +57,7 @@ PLANOS = [
     (87.6, 95.48, "pg11_esbarrao", "F"),
     (95.48, 99.74, "pg06_tio_urso", "B"),
     (99.74, 104.86, "pg07_tio_pinguins", "B"),
-    (104.86, 113.0, "pg10_tela_dividida", "F"),
+    (104.86, 113.0, "pg14_globo_coracoes", "F"),   # C13
     (113.0, FIM_MUSICA, "pg12_tio_violao_globo", "F"),  # tchau (trocar pela C14 quando chegar)
 ]
 TRANS = 0.3
@@ -101,7 +102,7 @@ def main():
                        "zoom": [1.0, 1.04] if k % 2 == 0 else [1.04, 1.0],
                        "transicao": "dissolve", "dur_transicao": TRANS})
         assert k == 0 or PLANOS[k - 1][2] != cena, f"cena repetida em sequência: {cena}"
-    edl = {"musica": "../../midia/audio/Polo_Gelado.mp3", "saida": "../../renders/polo_gelado_v1.mp4",
+    edl = {"musica": "../../midia/audio/Polo_Gelado.mp3", "saida": "../../renders/polo_gelado_v2.mp4",
            "largura": 1280, "altura": 720, "fps": 24, "fonte": "Fredoka", "fade_final": 1.5, "bolinha": True,
            "planos": planos, "legendas": legendas,
            "onomatopeias": [

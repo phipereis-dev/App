@@ -1,6 +1,6 @@
 {
  "musica": "../../midia/audio/Polo_Gelado.mp3",
- "saida": "../../renders/polo_gelado_v1.mp4",
+ "saida": "../../renders/polo_gelado_v2.mp4",
  "largura": 1280,
  "altura": 720,
  "fps": 24,
@@ -9,8 +9,8 @@
  "bolinha": true,
  "planos": [
   {
-   "clip": "../../midia/cenas/pg12_tio_violao_globo.mp4",
-   "cena": "pg12_tio_violao_globo",
+   "clip": "../../midia/cenas/pg01_tio_aponta_globo.mp4",
+   "cena": "pg01_tio_aponta_globo",
    "inicio": 0.0,
    "fim": 6.24,
    "entrada": 0.05,
@@ -23,11 +23,11 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/cenas/pg01_tio_aponta_globo.mp4",
-   "cena": "pg01_tio_aponta_globo",
+   "clip": "../../midia/cenas/pg13_urso_topo_globo.mp4",
+   "cena": "pg13_urso_topo_globo",
    "inicio": 6.24,
    "fim": 11.9,
-   "entrada": 2.15,
+   "entrada": 0.2,
    "velocidade": 1.0,
    "zoom": [
     1.04,
@@ -219,8 +219,8 @@
    "dur_transicao": 0.3
   },
   {
-   "clip": "../../midia/cenas/pg10_tela_dividida.mp4",
-   "cena": "pg10_tela_dividida",
+   "clip": "../../midia/cenas/pg14_globo_coracoes.mp4",
+   "cena": "pg14_globo_coracoes",
    "inicio": 104.86,
    "fim": 113.0,
    "entrada": 0.191,
