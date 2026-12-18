@@ -32,6 +32,7 @@ Duas fontes, nesta ordem de prioridade:
 - **Molde passeio (de "Fundo do Mar", ver `analise/letra-fundo-do-mar.md`):** verso-âncora que abre cada bloco; uma família de rima dona da música (ex.: -ão); série "-inho / normal / -ão"; cor dobrada ("azul azulado"); bicho fazendo arte; desafio ou pergunta para a criança no fim do bloco.
 - **Molde rotina (de "Fazendinha", ver `analise/letra-fazendinha.md`):** um momento do dia; os bichos "já" fizeram cada passo, então a criança também faz; rima tripla com a piada na terceira (cama/pijama/lama); trocadilho (manhã/manha); onomatopeia virando verbo (cocoricou); convite final.
 - **Molde brincadeira (de "Eu Quero Ver Você Me Pegar", ver `analise/letra-eu-quero-ver-voce-me-pegar.md`):** a letra dá os comandos de um jogo; série de comparações ("rápido feito um gato / um jato"); trava-língua de 1 verso; ponte que manda descansar.
+- **Nunca escrever indicação entre parênteses na letra** ("(pausa)", "(palmas)", "(som de mata)"): o Flow Music canta tudo. Em "Lá na Amazônia" ele cantou "som de mato e passarinhos" e "PAUSA!", e foi preciso cortar no áudio. A pausa se escreve com reticências ("é a… PREGUIÇA!"); os efeitos vão em `[Intro]` sem texto ou entram na montagem.
 - **Cada verso precisa poder ser desenhado no Flow.** Se não dá para mostrar, reescreva. Lembre das regras do personagem (ele não canta, não tira a cartola).
 
 ## Formato do clipe (decisão do usuário)

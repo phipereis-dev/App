@@ -9,7 +9,7 @@ Inspiração na fórmula (bichos, onomatopeias, música que vai se somando), sem
 
 ```
 [Intro]
-(palmas) Um, dois, três… e lá vai!
+Um, dois, três… e lá vai!
 
 [Refrão]
 Plim, plim, plim, a cartola vai tocar
