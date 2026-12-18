@@ -1,0 +1,1230 @@
+{
+ "musica": "../../midia/audio/Polo_Gelado.mp3",
+ "saida": "../../renders/polo_gelado_v1.mp4",
+ "largura": 1280,
+ "altura": 720,
+ "fps": 24,
+ "fonte": "Fredoka",
+ "fade_final": 1.5,
+ "bolinha": true,
+ "planos": [
+  {
+   "clip": "../../midia/cenas/pg12_tio_violao_globo.mp4",
+   "cena": "pg12_tio_violao_globo",
+   "inicio": 0.0,
+   "fim": 6.24,
+   "entrada": 0.05,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg01_tio_aponta_globo.mp4",
+   "cena": "pg01_tio_aponta_globo",
+   "inicio": 6.24,
+   "fim": 11.9,
+   "entrada": 2.15,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg03_pinguim_mergulha.mp4",
+   "cena": "pg03_pinguim_mergulha",
+   "inicio": 11.9,
+   "fim": 17.56,
+   "entrada": 0.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg02_globo_urso_pinguim.mp4",
+   "cena": "pg02_globo_urso_pinguim",
+   "inicio": 17.56,
+   "fim": 25.98,
+   "entrada": 0.186,
+   "velocidade": 0.907,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg04_urso_nada.mp4",
+   "cena": "pg04_urso_nada",
+   "inicio": 25.98,
+   "fim": 34.62,
+   "entrada": 0.183,
+   "velocidade": 0.885,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg05_urso_pula.mp4",
+   "cena": "pg05_urso_pula",
+   "inicio": 34.62,
+   "fim": 43.22,
+   "entrada": 0.183,
+   "velocidade": 0.889,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg06_tio_urso.mp4",
+   "cena": "pg06_tio_urso",
+   "inicio": 43.22,
+   "fim": 47.34,
+   "entrada": 0.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg07_tio_pinguins.mp4",
+   "cena": "pg07_tio_pinguins",
+   "inicio": 47.34,
+   "fim": 52.5,
+   "entrada": 0.2,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg10_tela_dividida.mp4",
+   "cena": "pg10_tela_dividida",
+   "inicio": 52.5,
+   "fim": 61.1,
+   "entrada": 0.183,
+   "velocidade": 0.889,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg08_pinguim_asas.mp4",
+   "cena": "pg08_pinguim_asas",
+   "inicio": 61.1,
+   "fim": 69.42,
+   "entrada": 0.188,
+   "velocidade": 0.918,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg09_pinguim_escorrega.mp4",
+   "cena": "pg09_pinguim_escorrega",
+   "inicio": 69.42,
+   "fim": 78.82,
+   "entrada": 0.173,
+   "velocidade": 0.82,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg02_globo_urso_pinguim.mp4",
+   "cena": "pg02_globo_urso_pinguim",
+   "inicio": 78.82,
+   "fim": 87.6,
+   "entrada": 0.181,
+   "velocidade": 0.871,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg11_esbarrao.mp4",
+   "cena": "pg11_esbarrao",
+   "inicio": 87.6,
+   "fim": 95.48,
+   "entrada": 0.195,
+   "velocidade": 0.967,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg06_tio_urso.mp4",
+   "cena": "pg06_tio_urso",
+   "inicio": 95.48,
+   "fim": 99.74,
+   "entrada": 3.55,
+   "velocidade": 1.0,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg07_tio_pinguins.mp4",
+   "cena": "pg07_tio_pinguins",
+   "inicio": 99.74,
+   "fim": 104.86,
+   "entrada": 2.69,
+   "velocidade": 1.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg10_tela_dividida.mp4",
+   "cena": "pg10_tela_dividida",
+   "inicio": 104.86,
+   "fim": 113.0,
+   "entrada": 0.191,
+   "velocidade": 0.937,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  },
+  {
+   "clip": "../../midia/cenas/pg12_tio_violao_globo.mp4",
+   "cena": "pg12_tio_violao_globo",
+   "inicio": 113.0,
+   "fim": 123.8,
+   "entrada": 0.173,
+   "velocidade": 0.82,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "transicao": "dissolve",
+   "dur_transicao": 0.3
+  }
+ ],
+ "legendas": [
+  {
+   "inicio": 6.09,
+   "fim": 12.56,
+   "texto": "Lá em cima, no norte, mora o urso polar",
+   "palavras": [
+    [
+     6.24,
+     "Lá"
+    ],
+    [
+     7.08,
+     "em"
+    ],
+    [
+     7.92,
+     "cima,"
+    ],
+    [
+     9.86,
+     "no"
+    ],
+    [
+     10.04,
+     "norte,"
+    ],
+    [
+     10.56,
+     "mora"
+    ],
+    [
+     11.04,
+     "o"
+    ],
+    [
+     11.32,
+     "urso"
+    ],
+    [
+     11.7,
+     "polar"
+    ]
+   ]
+  },
+  {
+   "inicio": 12.51,
+   "fim": 17.459999999999997,
+   "texto": "Lá embaixo, no sul, o pinguim vai nadar",
+   "palavras": [
+    [
+     12.66,
+     "Lá"
+    ],
+    [
+     13.12,
+     "embaixo,"
+    ],
+    [
+     14.2,
+     "no"
+    ],
+    [
+     14.46,
+     "sul,"
+    ],
+    [
+     15.06,
+     "o"
+    ],
+    [
+     15.24,
+     "pinguim"
+    ],
+    [
+     16.02,
+     "vai"
+    ],
+    [
+     16.3,
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "inicio": 17.41,
+   "fim": 21.36,
+   "texto": "Um de cada lado do mundo gelado",
+   "palavras": [
+    [
+     17.56,
+     "Um"
+    ],
+    [
+     17.85,
+     "de"
+    ],
+    [
+     18.14,
+     "cada"
+    ],
+    [
+     18.72,
+     "lado"
+    ],
+    [
+     19.31,
+     "do"
+    ],
+    [
+     19.6,
+     "mundo"
+    ],
+    [
+     20.33,
+     "gelado"
+    ]
+   ]
+  },
+  {
+   "inicio": 21.310000000000002,
+   "fim": 25.88,
+   "texto": "Cada um no seu polo, bem separado!",
+   "palavras": [
+    [
+     21.46,
+     "Cada"
+    ],
+    [
+     22.1,
+     "um"
+    ],
+    [
+     22.56,
+     "no"
+    ],
+    [
+     22.86,
+     "seu"
+    ],
+    [
+     23.22,
+     "polo,"
+    ],
+    [
+     24.22,
+     "bem"
+    ],
+    [
+     24.62,
+     "separado!"
+    ]
+   ]
+  },
+  {
+   "inicio": 25.830000000000002,
+   "fim": 30.32,
+   "texto": "Quem tem pelo branquinho e a pele pretinha?",
+   "palavras": [
+    [
+     25.98,
+     "Quem"
+    ],
+    [
+     26.32,
+     "tem"
+    ],
+    [
+     26.66,
+     "pelo"
+    ],
+    [
+     27.2,
+     "branquinho"
+    ],
+    [
+     27.9,
+     "e"
+    ],
+    [
+     28.44,
+     "a"
+    ],
+    [
+     28.8,
+     "pele"
+    ],
+    [
+     29.3,
+     "pretinha?"
+    ]
+   ]
+  },
+  {
+   "inicio": 30.270000000000003,
+   "fim": 34.519999999999996,
+   "texto": "É o urso polar, nadando na água geladinha!",
+   "palavras": [
+    [
+     30.42,
+     "É"
+    ],
+    [
+     30.72,
+     "o"
+    ],
+    [
+     31.24,
+     "urso"
+    ],
+    [
+     31.62,
+     "polar,"
+    ],
+    [
+     32.36,
+     "nadando"
+    ],
+    [
+     32.82,
+     "na"
+    ],
+    [
+     33.2,
+     "água"
+    ],
+    [
+     33.44,
+     "geladinha!"
+    ]
+   ]
+  },
+  {
+   "inicio": 34.47,
+   "fim": 38.82,
+   "texto": "E quem pula no gelo, tum, tum, sem cair?",
+   "palavras": [
+    [
+     34.62,
+     "E"
+    ],
+    [
+     35.12,
+     "quem"
+    ],
+    [
+     35.44,
+     "pula"
+    ],
+    [
+     35.9,
+     "no"
+    ],
+    [
+     36.22,
+     "gelo,"
+    ],
+    [
+     36.92,
+     "tum,"
+    ],
+    [
+     37.4,
+     "tum,"
+    ],
+    [
+     37.82,
+     "sem"
+    ],
+    [
+     38.1,
+     "cair?"
+    ]
+   ]
+  },
+  {
+   "inicio": 38.77,
+   "fim": 43.12,
+   "texto": "É o urso polar, que não para de sorrir!",
+   "palavras": [
+    [
+     38.92,
+     "É"
+    ],
+    [
+     39.05,
+     "o"
+    ],
+    [
+     39.18,
+     "urso"
+    ],
+    [
+     39.71,
+     "polar,"
+    ],
+    [
+     40.5,
+     "que"
+    ],
+    [
+     40.89,
+     "não"
+    ],
+    [
+     41.29,
+     "para"
+    ],
+    [
+     41.82,
+     "de"
+    ],
+    [
+     42.08,
+     "sorrir!"
+    ]
+   ]
+  },
+  {
+   "inicio": 43.07,
+   "fim": 47.24,
+   "texto": "Lá em cima, no norte, mora o urso polar",
+   "palavras": [
+    [
+     43.22,
+     "Lá"
+    ],
+    [
+     43.47,
+     "em"
+    ],
+    [
+     43.72,
+     "cima,"
+    ],
+    [
+     44.35,
+     "no"
+    ],
+    [
+     44.6,
+     "norte,"
+    ],
+    [
+     45.35,
+     "mora"
+    ],
+    [
+     45.85,
+     "o"
+    ],
+    [
+     45.97,
+     "urso"
+    ],
+    [
+     46.47,
+     "polar"
+    ]
+   ]
+  },
+  {
+   "inicio": 47.190000000000005,
+   "fim": 52.4,
+   "texto": "Lá embaixo, no sul, o pinguim vai nadar",
+   "palavras": [
+    [
+     47.34,
+     "Lá"
+    ],
+    [
+     48.08,
+     "embaixo,"
+    ],
+    [
+     49.12,
+     "no"
+    ],
+    [
+     49.34,
+     "sul,"
+    ],
+    [
+     49.92,
+     "o"
+    ],
+    [
+     50.14,
+     "pinguim"
+    ],
+    [
+     50.92,
+     "vai"
+    ],
+    [
+     51.22,
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "inicio": 52.35,
+   "fim": 56.26,
+   "texto": "Um de cada lado do mundo gelado",
+   "palavras": [
+    [
+     52.5,
+     "Um"
+    ],
+    [
+     52.79,
+     "de"
+    ],
+    [
+     53.08,
+     "cada"
+    ],
+    [
+     53.65,
+     "lado"
+    ],
+    [
+     54.23,
+     "do"
+    ],
+    [
+     54.52,
+     "mundo"
+    ],
+    [
+     55.24,
+     "gelado"
+    ]
+   ]
+  },
+  {
+   "inicio": 56.21,
+   "fim": 61.0,
+   "texto": "Cada um no seu polo, bem separado!",
+   "palavras": [
+    [
+     56.36,
+     "Cada"
+    ],
+    [
+     57.02,
+     "um"
+    ],
+    [
+     57.48,
+     "no"
+    ],
+    [
+     57.8,
+     "seu"
+    ],
+    [
+     58.08,
+     "polo,"
+    ],
+    [
+     59.08,
+     "bem"
+    ],
+    [
+     59.5,
+     "separado!"
+    ]
+   ]
+  },
+  {
+   "inicio": 60.95,
+   "fim": 65.46000000000001,
+   "texto": "Quem tem asa, mas não voa no céu azul?",
+   "palavras": [
+    [
+     61.1,
+     "Quem"
+    ],
+    [
+     61.67,
+     "tem"
+    ],
+    [
+     62.1,
+     "asa,"
+    ],
+    [
+     62.68,
+     "mas"
+    ],
+    [
+     63.11,
+     "não"
+    ],
+    [
+     63.54,
+     "voa"
+    ],
+    [
+     63.97,
+     "no"
+    ],
+    [
+     64.25,
+     "céu"
+    ],
+    [
+     64.68,
+     "azul?"
+    ]
+   ]
+  },
+  {
+   "inicio": 65.41,
+   "fim": 69.32000000000001,
+   "texto": "É o pinguim, que mora lá no Polo Sul!",
+   "palavras": [
+    [
+     65.56,
+     "É"
+    ],
+    [
+     65.69,
+     "o"
+    ],
+    [
+     65.82,
+     "pinguim,"
+    ],
+    [
+     66.85,
+     "que"
+    ],
+    [
+     67.24,
+     "mora"
+    ],
+    [
+     67.75,
+     "lá"
+    ],
+    [
+     68.01,
+     "no"
+    ],
+    [
+     68.27,
+     "Polo"
+    ],
+    [
+     68.78,
+     "Sul!"
+    ]
+   ]
+  },
+  {
+   "inicio": 69.27,
+   "fim": 74.28,
+   "texto": "E quem escorrega de barriga, zum, no chão gelado?",
+   "palavras": [
+    [
+     69.42,
+     "E"
+    ],
+    [
+     69.54,
+     "quem"
+    ],
+    [
+     70.02,
+     "escorrega"
+    ],
+    [
+     71.09,
+     "de"
+    ],
+    [
+     71.32,
+     "barriga,"
+    ],
+    [
+     72.28,
+     "zum,"
+    ],
+    [
+     72.75,
+     "no"
+    ],
+    [
+     72.99,
+     "chão"
+    ],
+    [
+     73.47,
+     "gelado?"
+    ]
+   ]
+  },
+  {
+   "inicio": 74.22999999999999,
+   "fim": 78.72,
+   "texto": "É o pinguim de fraque, todo arrumado!",
+   "palavras": [
+    [
+     74.38,
+     "É"
+    ],
+    [
+     74.5,
+     "o"
+    ],
+    [
+     74.61,
+     "pinguim"
+    ],
+    [
+     75.43,
+     "de"
+    ],
+    [
+     75.66,
+     "fraque,"
+    ],
+    [
+     76.48,
+     "todo"
+    ],
+    [
+     76.95,
+     "arrumado!"
+    ]
+   ]
+  },
+  {
+   "inicio": 78.66999999999999,
+   "fim": 82.44000000000001,
+   "texto": "O urso no norte, o pinguim no sul",
+   "palavras": [
+    [
+     78.82,
+     "O"
+    ],
+    [
+     78.95,
+     "urso"
+    ],
+    [
+     79.49,
+     "no"
+    ],
+    [
+     79.76,
+     "norte,"
+    ],
+    [
+     80.56,
+     "o"
+    ],
+    [
+     80.69,
+     "pinguim"
+    ],
+    [
+     81.63,
+     "no"
+    ],
+    [
+     81.9,
+     "sul"
+    ]
+   ]
+  },
+  {
+   "inicio": 82.39,
+   "fim": 87.5,
+   "texto": "Nunca se encontram, nem no mar azul",
+   "palavras": [
+    [
+     82.54,
+     "Nunca"
+    ],
+    [
+     83.8,
+     "se"
+    ],
+    [
+     84.28,
+     "encontram,"
+    ],
+    [
+     84.72,
+     "nem"
+    ],
+    [
+     85.08,
+     "no"
+    ],
+    [
+     85.34,
+     "mar"
+    ],
+    [
+     86.06,
+     "azul"
+    ]
+   ]
+  },
+  {
+   "inicio": 87.44999999999999,
+   "fim": 91.58000000000001,
+   "texto": "E se um dia eles se esbarrassem?",
+   "palavras": [
+    [
+     87.6,
+     "E"
+    ],
+    [
+     87.75,
+     "se"
+    ],
+    [
+     88.04,
+     "um"
+    ],
+    [
+     88.33,
+     "dia"
+    ],
+    [
+     88.77,
+     "eles"
+    ],
+    [
+     89.35,
+     "se"
+    ],
+    [
+     89.65,
+     "esbarrassem?"
+    ]
+   ]
+  },
+  {
+   "inicio": 91.53,
+   "fim": 95.38000000000001,
+   "texto": "Ai, meu Deus do céu... cada um pro seu lugar!",
+   "palavras": [
+    [
+     91.68,
+     "Ai,"
+    ],
+    [
+     91.98,
+     "meu"
+    ],
+    [
+     92.28,
+     "Deus"
+    ],
+    [
+     92.69,
+     "do"
+    ],
+    [
+     92.89,
+     "céu..."
+    ],
+    [
+     93.49,
+     "cada"
+    ],
+    [
+     93.89,
+     "um"
+    ],
+    [
+     94.09,
+     "pro"
+    ],
+    [
+     94.39,
+     "seu"
+    ],
+    [
+     94.7,
+     "lugar!"
+    ]
+   ]
+  },
+  {
+   "inicio": 95.33,
+   "fim": 99.64,
+   "texto": "Lá em cima, no norte, mora o urso polar",
+   "palavras": [
+    [
+     95.48,
+     "Lá"
+    ],
+    [
+     95.74,
+     "em"
+    ],
+    [
+     96.0,
+     "cima,"
+    ],
+    [
+     96.65,
+     "no"
+    ],
+    [
+     96.91,
+     "norte,"
+    ],
+    [
+     97.68,
+     "mora"
+    ],
+    [
+     98.2,
+     "o"
+    ],
+    [
+     98.33,
+     "urso"
+    ],
+    [
+     98.85,
+     "polar"
+    ]
+   ]
+  },
+  {
+   "inicio": 99.58999999999999,
+   "fim": 104.76,
+   "texto": "Lá embaixo, no sul, o pinguim vai nadar",
+   "palavras": [
+    [
+     99.74,
+     "Lá"
+    ],
+    [
+     100.42,
+     "embaixo,"
+    ],
+    [
+     101.48,
+     "no"
+    ],
+    [
+     101.72,
+     "sul,"
+    ],
+    [
+     102.34,
+     "o"
+    ],
+    [
+     102.48,
+     "pinguim"
+    ],
+    [
+     103.26,
+     "vai"
+    ],
+    [
+     103.58,
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "inicio": 104.71,
+   "fim": 108.64,
+   "texto": "Um de cada lado do mundo gelado",
+   "palavras": [
+    [
+     104.86,
+     "Um"
+    ],
+    [
+     105.16,
+     "de"
+    ],
+    [
+     105.46,
+     "cada"
+    ],
+    [
+     106.06,
+     "lado"
+    ],
+    [
+     106.66,
+     "do"
+    ],
+    [
+     106.95,
+     "mundo"
+    ],
+    [
+     107.7,
+     "gelado"
+    ]
+   ]
+  },
+  {
+   "inicio": 108.58999999999999,
+   "fim": 113.6,
+   "texto": "Cada um no seu polo, bem separado!",
+   "palavras": [
+    [
+     108.74,
+     "Cada"
+    ],
+    [
+     109.38,
+     "um"
+    ],
+    [
+     109.84,
+     "no"
+    ],
+    [
+     110.16,
+     "seu"
+    ],
+    [
+     110.44,
+     "polo,"
+    ],
+    [
+     111.44,
+     "bem"
+    ],
+    [
+     111.86,
+     "separado!"
+    ]
+   ]
+  },
+  {
+   "inicio": 118.27,
+   "fim": 121.0,
+   "texto": "Tchau, tchau!",
+   "palavras": [
+    [
+     118.42,
+     "Tchau,"
+    ],
+    [
+     119.62,
+     "tchau!"
+    ]
+   ]
+  }
+ ],
+ "onomatopeias": [
+  {
+   "inicio": 36.9,
+   "fim": 38.8,
+   "texto": "TUM, TUM!",
+   "x": 0.78,
+   "y": 0.28
+  },
+  {
+   "inicio": 72.2,
+   "fim": 74.0,
+   "texto": "ZUM!",
+   "x": 0.8,
+   "y": 0.3
+  },
+  {
+   "inicio": 78.2,
+   "fim": 79.8,
+   "texto": "UHUL!",
+   "x": 0.2,
+   "y": 0.3
+  }
+ ]
+}
